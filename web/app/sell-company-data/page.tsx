@@ -7,7 +7,6 @@ import { Container, SectionLabel } from '@/components/page-shell';
 import { DisclosureBar, Headline, StatRow } from '@/components/training-ui';
 import { FaqSection } from '@/components/faq-section';
 import { PartnerLink } from '@/components/partner-link';
-import { CopyCode } from '@/components/copy-code';
 import { AnonymizationGraphic } from '@/components/anonymization-graphic';
 import { REPORTED_DEALS } from '@/lib/data-deals';
 import { ValuationLeadForm } from '@/components/valuation-lead-form';
@@ -54,7 +53,7 @@ export default function SellCompanyDataPage() {
     },
     {
       question: 'Which companies is Mercor looking for?',
-      answer: `Mercor is currently buying data from construction, semiconductor and materials, digital health, manufacturing, law and cybersecurity companies, paying companies up to ${MERCOR_TOP_PAYOUT}. Apply at data.mercor.com and enter referral code ${MERCOR_REFERRAL_CODE}.`,
+      answer: `Mercor is currently buying data from construction, semiconductor and materials, digital health, manufacturing, law and cybersecurity companies, paying companies up to ${MERCOR_TOP_PAYOUT}. Apply through our Mercor link, which applies referral code ${MERCOR_REFERRAL_CODE} automatically.`,
     },
     {
       question: 'Can a company that has shut down still sell its data?',
@@ -147,8 +146,9 @@ export default function SellCompanyDataPage() {
             <div className="mb-8 grid gap-6 lg:grid-cols-[2fr_1fr] lg:items-end">
               <Headline as="h2" lead="Mercor is buying industry data." rest={`Up to ${MERCOR_TOP_PAYOUT} for the right company. These are the types it wants now.`} />
               <div className="flex flex-col gap-3 lg:items-end">
-                <p className="text-sm text-muted-foreground">Enter this referral code when you apply</p>
-                <CopyCode code={MERCOR_REFERRAL_CODE} />
+                <PartnerLink href={MERCOR_APPLY_URL} program="mercor" placement="mercor_header" className="btn-money inline-flex h-11 items-center rounded-full px-6 text-sm font-medium">
+                  Apply with Mercor
+                </PartnerLink>
               </div>
             </div>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -168,7 +168,7 @@ export default function SellCompanyDataPage() {
               <PartnerLink href={MERCOR_APPLY_URL} program="mercor" placement="mercor_section" className="btn-money inline-flex h-11 items-center rounded-full px-6 text-sm font-medium">
                 Apply with Mercor
               </PartnerLink>
-              <p className="text-sm text-muted-foreground">Use code <span className="font-mono font-medium text-foreground">{MERCOR_REFERRAL_CODE}</span> on the application.</p>
+              <p className="text-sm text-muted-foreground">Our referral code <span className="font-mono font-medium text-foreground">{MERCOR_REFERRAL_CODE}</span> is applied automatically.</p>
             </div>
           </section>
         </Container>

@@ -123,7 +123,7 @@ export default function DataWorthPage() {
       <PartnerLink key="m" href={MERCOR_APPLY_URL} program="mercor" placement="worth_buyers" className="underline underline-offset-4">Mercor Data</PartnerLink>,
       `Operating companies in ${MERCOR_WANTED.map((w) => w.title.toLowerCase()).join(', ')}`,
       `Up to ${MERCOR_TOP_PAYOUT}`,
-      `Apply at data.mercor.com with code ${MERCOR_REFERRAL_CODE}`,
+      `Apply through our link (code ${MERCOR_REFERRAL_CODE} applied automatically)`,
     ],
     [
       cite(SIMPLECLOSURE_URL, 'SimpleClosure Asset Hub'),

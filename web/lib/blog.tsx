@@ -368,8 +368,8 @@ function DataBody() {
       <Table head={['Company type', 'Size', 'Earns']} rows={MERCOR_WANTED.map((item) => [item.title, item.size, item.earns])} />
       <p>
         Mercor applications go through{' '}
-        <a href={MERCOR_APPLY_URL} target="_blank" rel="sponsored noopener noreferrer" className="underline underline-offset-4">data.mercor.com</a>, with referral code{' '}
-        <strong className="font-mono">{MERCOR_REFERRAL_CODE}</strong>.
+        <a href={MERCOR_APPLY_URL} target="_blank" rel="sponsored noopener noreferrer" className="underline underline-offset-4">data.mercor.com</a>; that link applies referral code{' '}
+        <strong className="font-mono">{MERCOR_REFERRAL_CODE}</strong> automatically.
       </p>
       <h2>How the process works</h2>
       <ol>

@@ -21,9 +21,9 @@ export const isDefunct = (deal: DataPartnership) => /defunct/i.test(deal.title);
 export const DATA_DISCLOSURE =
   'Links on this page include our micro1 referral code, and the Mercor code below is ours. Artificial Jobs may earn a referral fee if your company becomes a data partner. This page is not legal advice.';
 
-/** Mercor Data takes the referral code typed in at application; there is no referral link. */
+/** Mercor Data reads ?ref=<code> from the landing URL and stores it for signup, so the link carries our code. */
 export const MERCOR_REFERRAL_CODE = 'HMFNVJTM';
-export const MERCOR_APPLY_URL = 'https://data.mercor.com/';
+export const MERCOR_APPLY_URL = `https://data.mercor.com/listings/?ref=${MERCOR_REFERRAL_CODE}`;
 export const MERCOR_TOP_PAYOUT = '$1.5M';
 
 /** Company types Mercor is looking for and what each earns the company (Mercor referral page, Oct 2026). */
