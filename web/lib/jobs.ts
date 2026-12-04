@@ -78,6 +78,23 @@ export const trainingJobs: Job[] = allJobs.filter(job => isPlatform(job) && isOp
 export const micro1Jobs: Job[] = trainingJobs.filter(job => job.source === 'micro1');
 export const mercorJobs: Job[] = trainingJobs.filter(job => job.source === 'mercor');
 
+/**
+ * Regional and batch variants share the opening of their description with a sibling listing.
+ * They stay reachable, but only the first of each group is indexed or listed in the sitemap,
+ * so Google spends its crawl on pages that say something different.
+ */
+const duplicateJobSlugs = new Set<string>();
+{
+  const seen = new Set<string>();
+  for (const job of trainingJobs) {
+    const key = (job.description || '').slice(0, 200).trim().toLowerCase();
+    if (!key) continue;
+    if (seen.has(key)) duplicateJobSlugs.add(job.slug!);
+    else seen.add(key);
+  }
+}
+export const isIndexableJob = (job: Job) => !duplicateJobSlugs.has(job.slug!);
+
 /** The expert network a listing comes from (micro1 or Mercor). */
 export function platformOf(job: Job) {
   return PLATFORMS[isPlatform(job) ? job.source : 'micro1'];

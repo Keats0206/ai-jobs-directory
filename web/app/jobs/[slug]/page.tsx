@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
 import Link from 'next/link';
-import { trainingJobs, getJobBySlug, platformOf } from '@/lib/jobs';
+import { trainingJobs, getJobBySlug, platformOf, isIndexableJob } from '@/lib/jobs';
 import { byPay, formatPay, REFERRAL_DISCLOSURE } from '@/lib/training-jobs';
 import { timeAgo } from '@/lib/job-utils';
 import { datePosted, validThrough, employmentType } from '@/lib/job-quality';
@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${job.title} — AI Training Job${pay ? `, ${pay}` : ''}`,
     description: `${job.title}: paid AI training work for ${job.field_label || 'expert'} professionals${pay ? ` at ${pay}` : ''}. Help AI labs evaluate and improve their models. Apply via ${platformOf(job).name}.`,
     alternates: { canonical: `/jobs/${job.slug}` },
+    ...(isIndexableJob(job) ? {} : { robots: { index: false, follow: true } }),
     openGraph: { title: `${job.title} — AI Training Job`, description: `${pay ? `${pay} · ` : ''}${job.field_label || 'Expert'} · Artificial Jobs` },
   };
 }

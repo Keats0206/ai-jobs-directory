@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { trainingJobs, micro1Jobs, mercorJobs, type Job } from '@/lib/jobs';
+import { trainingJobs, micro1Jobs, mercorJobs, isIndexableJob, type Job } from '@/lib/jobs';
 import { getTrainingFields, getTrainingCollections } from '@/lib/training-jobs';
 import { posts, dataUpdated } from '@/lib/blog';
 import { getEditions, editionPath } from '@/lib/pay-index';
@@ -31,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'daily' as const,
       priority: 0.9,
     })),
-    ...trainingJobs.map(job => ({
+    ...trainingJobs.filter(isIndexableJob).map(job => ({
       url: `${base}/jobs/${job.slug}`,
       lastModified: latest([job]),
       changeFrequency: 'weekly' as const,
