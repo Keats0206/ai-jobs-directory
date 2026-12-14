@@ -380,7 +380,7 @@
       "Fire & Building Plan Review"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-machinist-construction-field-ops-lead-micro1-5864",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -686,7 +686,7 @@
       "Contract Redlining"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "commercial-attorney-micro1-5867",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -1038,7 +1038,7 @@
       "Industry Partnerships"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "research-marketing-lead-micro1-5871",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -1237,7 +1237,7 @@
       "Case Analysis"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "litigation-attorney-micro1-5873",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -1386,7 +1386,7 @@
       "summarizing complex legal concepts"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "junior-lawyer-micro1-5875",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -1634,7 +1634,7 @@
       "interpretation and synthesis of complex legal issues"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "lawyer-micro1-5878",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -3279,7 +3279,7 @@
       "C++"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "puzzle-solver-coding-micro1-5896",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -3378,7 +3378,7 @@
       "Attention to Detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "data-video-generalist-us-based-micro1-5897",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -3630,7 +3630,7 @@
       "Legal-uncertainty reasoning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-legal-advisor-micro1-5900",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -5696,7 +5696,7 @@
       "CPT"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "certified-inpatient-coder-micro1-5922",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -6100,7 +6100,7 @@
       "Equipment Fault Diagnosis"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-field-service-technician-micro1-5926",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -6203,7 +6203,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "car-mounted-360-video-recorder-micro1-5927",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
     "applicant_countries": [
@@ -6266,7 +6266,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Machine Learning Engineer",
@@ -6403,7 +6404,7 @@
       "Semiconductor Package Inspection (C SAM and X ray)"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-electronics-quality-engineer-micro1-5929",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -6763,7 +6764,7 @@
       "analytical thinking"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "special-forces-operator-micro1-5933",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -7491,7 +7492,7 @@
       "remote work discipline"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "rates-trader-micro1-5940",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -7595,7 +7596,7 @@
       "Typescript"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "sr-full-stack-software-engineer-micro1-5941",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -7804,7 +7805,7 @@
       "Quality Assurance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "hospitalist-physician-micro1-5943",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -8362,7 +8363,7 @@
       "RAG/AI Automation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "forward-deployed-engineer-micro1-5949",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -8702,7 +8703,7 @@
       "Campaing performance monitoring"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "recruitment-marketing-specialist-micro1-5953",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -8808,7 +8809,7 @@
       "providing structured feedback"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "personal-injury-lawyer-micro1-5954",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -8910,7 +8911,7 @@
       "NDAs"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "contract-attorney-micro1-5955",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -9955,7 +9956,7 @@
       "Approach Plate & Flight Ops Briefing"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-aviation-maintenance-inspector-micro1-5966",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -10162,7 +10163,7 @@
       "Pediatrics"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "pediatric-hospitalist-micro1-5968",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -10261,7 +10262,7 @@
       "ICD-10-PCS"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "inpatient-medical-coder-micro1-5969",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -11803,7 +11804,7 @@
       "Partnerships"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "data-partnerships-manager-micro1-5985",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -12424,7 +12425,7 @@
       "feedback provision"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "employment-lawyer-micro1-5991",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -12878,7 +12879,7 @@
       "Government Source Inspection (DCMA & FAR Part 46)"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "qa-source-inspection-micro1-5996",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -12977,7 +12978,7 @@
       "Proportionality reasoning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "humanitarian-aid-representative-micro1-5997",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -13178,7 +13179,7 @@
       "DevOps"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "rust-architect-backend-developer-micro1-5999",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -13588,7 +13589,7 @@
       "Hospital Medicine"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "inpatient-care-physician-md-do-micro1-6003",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -13799,7 +13800,7 @@
       "analytical reasoning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "fighter-pilot-micro1-6005",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -13999,7 +14000,7 @@
       "Household Tasks"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "at-home-video-recorder-micro1-6007",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -14497,7 +14498,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "defense-analyst-micro1-6013",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -14701,7 +14702,7 @@
       "Household Tasks"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "at-home-video-recorder-latam-micro1-6015",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -15365,7 +15366,7 @@
       "HCPCS"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "medical-coder-micro1-6022",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -16302,7 +16303,7 @@
       "Internal Medicine"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "internal-medicine-hospitalist-micro1-6031",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -16824,7 +16825,7 @@
       "data quality assurance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "medical-coder-ccs-cic-micro1-6036",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -17077,7 +17078,7 @@
       "Applied Math"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "mathematics-expert-msc-phd-micro1-6039",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -17218,7 +17219,7 @@
       "Non-disclosure agreement"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "saas-contracts-counsel-micro1-6041",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -18051,7 +18052,7 @@
       "CPT"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "inpatient-coder-ccs-micro1-6050",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -18793,7 +18794,7 @@
       "Client Delivery"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "strategic-project-lead-robotics-micro1-6058",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -19090,7 +19091,7 @@
       "irs dispute resolution"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "tax-attorney-micro1-6062",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -19193,7 +19194,7 @@
       "Additive Manufacturing (LPBF) Defect Disposition"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-metallurgist-welding-inspector-micro1-6063",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -19547,7 +19548,7 @@
       "Data Workflows"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "associate-forward-deployed-engineer-afde-micro1-6067",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -19647,7 +19648,7 @@
       "Agentic Legal Workflows"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "domain-researcher-legal-micro1-6068",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -20108,7 +20109,7 @@
       "Agentic Finance Workflows"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "domain-researcher-finance-m-a-micro1-6073",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -20807,7 +20808,7 @@
       "collaboration with stakeholders"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "registered-nurse-micro1-6081",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -20979,7 +20980,7 @@
     "company": "micro1",
     "apply_url": "https://jobs.micro1.ai/post/c3af6520-9ea8-4717-b8c6-2b9dee8ee470?referralCode=f6cf7f5c-2a5b-4156-ac3e-e6dc8329426d&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
     "location": "Remote",
-    "is_remote": false,
+    "is_remote": true,
     "salary_min": 0,
     "salary_max": 0,
     "tags": [
@@ -20988,7 +20989,7 @@
     ],
     "description": "Role Title: Education Practitioner - Learning & Assessment Specialist\n\nRole Type: Contractor\n\nLocation: Remote - USA Preferred \n\nmicro1 is engaging Education Practitioner - Learning & Assessment Specialists to contribute expertise to a customer’s innovative education project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\n\nScope of Work\n\n- Evaluate and refine interactive learning materials, including quizzes, formative assessments, and tutoring content for accuracy, pedagogical soundness, and learner engagement.\n- Analyze learning interactions to determine effectiveness in building durable understanding rather than rote answer provision.\n- Apply and enhance assessment rubrics, grading criteria, and outcome measurement tools to ensure high standards of learner evaluation.\n- Provide expert feedback on educational content, ensuring academic rigor, suitability for diverse learners, and alignment with learning objectives.\n- Develop, review, or iterate on visual and multimodal instructional resources to enhance comprehension and retention.\n- Document observations and recommendations with clarity and precision, prioritizing strong written and verbal communication for effective collaboration.\n- Contribute insights to improve AI-driven educational tools and resources, drawing on experience with learning design and evaluation.\n\nPreferred Qualifications\n\n- Extensive experience as an instructional designer, learning scientist, assessment specialist, or educator within K-12, higher education, or edtech contexts.\n- Demonstrated success designing, evaluating, or delivering tutoring, quizzes, formative assessments, or interactive educational media.\n- Proficiency in judging academic correctness, learner appropriateness, and the developmental value of educational activities.\n- Hands-on practice developing or applying rubrics, outcome measurement strategies, or innovative grading systems.\n- Experience creating or optimizing visual, interactive, or multimodal learning materials for diverse audiences.\n- Exceptional written and verbal communication skills, supporting precise feedback and effective remote collaboration.\n- Strong preference for professionals with availability aligned to the US Pacific Time zone.",
     "job_type": "Contract",
-    "date_posted": "2026-11-11T06:43:20+00:00",
+    "date_posted": "2026-11-24T04:47:38+00:00",
     "source": "micro1",
     "source_board": "micro1:referral",
     "source_job_id": "c3af6520-9ea8-4717-b8c6-2b9dee8ee470",
@@ -21000,19 +21001,77 @@
     "referral_reward": 500.0,
     "is_referral": true,
     "openings": 50,
-    "high_demand": true,
+    "high_demand": false,
     "skills": [
       "instructional designers",
       "educators"
     ],
     "source_verified": true,
-    "last_verified": "2026-11-14T13:01:00.494642+00:00",
-    "status": "closed",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
     "slug": "education-practitioner-learning-assessment-specialist-micro1-6083",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
-    "applicant_countries": [],
-    "details_fetched_at": "2026-11-14T13:01:00.494642+00:00",
-    "closed_at": "2026-11-20T12:20:06.607320+00:00"
+    "applicant_countries": [
+      "Bangladesh",
+      "Hong Kong",
+      "India",
+      "Indonesia",
+      "Japan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Malaysia",
+      "Pakistan",
+      "Philippines",
+      "Singapore",
+      "Sri Lanka",
+      "Taiwan",
+      "Thailand",
+      "Uzbekistan",
+      "Vietnam",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Italy",
+      "Netherlands",
+      "Portugal",
+      "Russia",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Mexico",
+      "Peru",
+      "Algeria",
+      "Bahrain",
+      "Egypt",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Lebanon",
+      "Libya",
+      "Morocco",
+      "Oman",
+      "Palestine",
+      "Qatar",
+      "Saudi Arabia",
+      "Tunisia",
+      "United Arab Emirates",
+      "United States",
+      "Canada",
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ghana",
+      "Ethiopia"
+    ],
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Passport Acceptance Agent",
@@ -21408,7 +21467,7 @@
       "collaborative communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "quantitative-rates-researcher-micro1-6088",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -21825,7 +21884,7 @@
       "Contract Drafting"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "derivatives-counsel-isda-specialist-micro1-6092",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -22323,7 +22382,7 @@
       "Communications Strategy"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "head-of-communications-micro1-6097",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -22423,7 +22482,7 @@
       "Human Data"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "human-data-manager-micro1-6098",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -22523,7 +22582,7 @@
       "Contract Redlining"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "contracts-attorney-micro1-6099",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -22825,7 +22884,7 @@
       "Agentic Finance Workflows"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "domain-researcher-finance-micro1-6102",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -23282,7 +23341,7 @@
       "legal technology"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "lawyer-micro1-6107",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -23795,7 +23854,7 @@
       "Agentic Medical Workflows"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "domain-researcher-medical-micro1-6112",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -24214,7 +24273,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "law-student-micro1-6116",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -24312,7 +24371,7 @@
       "Marine Survey Reporting & Standards"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-marine-cargo-and-draft-surveyor-micro1-6117",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -24724,7 +24783,7 @@
       "primary care expertise"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "family-medicine-physician-md-micro1-6121",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -25791,7 +25850,7 @@
       "research skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "us-macroeconomist-micro1-6134",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -27605,7 +27664,7 @@
       "Liability Assessment"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-cargo-and-parcel-claims-examiner-micro1-6154",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -27806,7 +27865,7 @@
       "Contents Identification"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-insurance-claims-expert-liability-property-contents-micro1-6156",
     "first_seen": "2026-10-24T15:04:35.793576+00:00",
@@ -28443,7 +28502,7 @@
       "AI training"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "finance-accounting-expert-micro1-302",
     "first_seen": "2026-10-24T17:34:13.595555+00:00",
@@ -28713,7 +28772,7 @@
       "Humanitarian Law"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-ihl-expert-micro1-307",
     "first_seen": "2026-10-28T20:45:55.299292+00:00",
@@ -28813,7 +28872,7 @@
       "ML Research & Experimental Design"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-model-training-post-training-research-micro1-308",
     "first_seen": "2026-10-28T20:45:55.299292+00:00",
@@ -28913,7 +28972,7 @@
       "Technical Leadership & Systems Architecture"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-data-engineering-micro1-309",
     "first_seen": "2026-10-28T20:45:55.299292+00:00",
@@ -29705,7 +29764,7 @@
       "CPT"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "certified-inpatient-medical-coder-micro1-326",
     "first_seen": "2026-10-28T20:45:55.299292+00:00",
@@ -30018,7 +30077,7 @@
       "Technical Leadership & System Ownership"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-model-training-infra-platform-micro1-332",
     "first_seen": "2026-10-28T20:45:55.299292+00:00",
@@ -30207,7 +30266,7 @@
       "Technical Leadership & Systems Architecture"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-infrastructure-micro1-335",
     "first_seen": "2026-10-28T20:45:55.299292+00:00",
@@ -30457,7 +30516,7 @@
       "Inference Optimization & Model Deployment"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-model-training-applied-research-micro1-339",
     "first_seen": "2026-10-28T20:45:55.299292+00:00",
@@ -30671,7 +30730,7 @@
     ],
     "description": "**Role Type:** Contractor\n\n**Location:** United States, Remote\n\n**Compensation:** $60-$70 USD per hour\n\nmicro1 is engaging Registered Nurses to contribute their expertise to a dynamic project for a valued customer. In this role, you'll apply your inpatient clinical expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required. Your domain knowledge is what matters.\n\n## Scope of Work\n\n- Annotate and review clinical content and inpatient documentation (nursing notes, progress notes, care plans, orders, lab results, and discharge summaries), ensuring accuracy, clinical soundness, and completeness.\n- Evaluate AI-generated outputs for clinical accuracy, safety, and appropriateness across a range of inpatient populations and care scenarios.\n- Apply bedside nursing judgment and knowledge of inpatient workflows, standards of care, and documentation practices to validate and enrich datasets.\n- Collaborate with project stakeholders via written and verbal communication to clarify requirements and resolve ambiguities in clinical documentation.\n- Provide high-quality feedback on guidelines and edge cases to improve project workflows and model understanding.\n\n## Preferred Qualifications\n\n- Based in the United States and able to practice as a Registered Nurse in the U.S.\n- Recent inpatient bedside RN experience.\n- Broad clinical exposure, with comfort reviewing documentation across different inpatient populations rather than a narrow specialty.\n- Experience in an academic or large health system setting (e.g., a large teaching hospital), with exposure to complex patients, workflows, and documentation practices.\n- Previous annotation experience with positive performance reviews.\n- Proficiency with both written and verbal communication, with a strong attention to clarity and detail.",
     "job_type": "Contract",
-    "date_posted": "2026-10-27T08:51:29+00:00",
+    "date_posted": "2026-12-14T13:10:48+00:00",
     "source": "micro1",
     "source_board": "micro1:referral",
     "source_job_id": "f0a479de-d301-42c3-93ec-b68b0074ce6e",
@@ -30697,13 +30756,71 @@
       "collaboration with stakeholders"
     ],
     "source_verified": true,
-    "last_verified": "2026-11-21T15:44:37.977587+00:00",
-    "status": "closed",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
     "slug": "registered-nurse-micro1-343",
     "first_seen": "2026-10-28T20:45:55.299292+00:00",
-    "applicant_countries": [],
-    "details_fetched_at": "2026-11-21T15:44:37.977587+00:00",
-    "closed_at": "2026-12-02T23:08:41.075325+00:00"
+    "applicant_countries": [
+      "Bangladesh",
+      "Hong Kong",
+      "India",
+      "Indonesia",
+      "Japan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Malaysia",
+      "Pakistan",
+      "Philippines",
+      "Singapore",
+      "Sri Lanka",
+      "Taiwan",
+      "Thailand",
+      "Uzbekistan",
+      "Vietnam",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Italy",
+      "Netherlands",
+      "Portugal",
+      "Russia",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Mexico",
+      "Peru",
+      "Algeria",
+      "Bahrain",
+      "Egypt",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Lebanon",
+      "Libya",
+      "Morocco",
+      "Oman",
+      "Palestine",
+      "Qatar",
+      "Saudi Arabia",
+      "Tunisia",
+      "United Arab Emirates",
+      "United States",
+      "Canada",
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ghana",
+      "Ethiopia"
+    ],
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Senior Flight Operations Expert",
@@ -30737,7 +30854,7 @@
       "Regulatory operations compliance (Part 121 - 135 - ICAO)"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-flight-operations-expert-micro1-344",
     "first_seen": "2026-10-28T23:12:00.973029+00:00",
@@ -30984,7 +31101,7 @@
       "Fiber optic inspection"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-advanced-ndt-and-imaging-specialist-micro1-348",
     "first_seen": "2026-10-28T23:12:00.973029+00:00",
@@ -31084,7 +31201,7 @@
       "critical thinking"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-intelligence-analyst-national-security-micro1-349",
     "first_seen": "2026-10-28T23:12:00.973029+00:00",
@@ -31181,7 +31298,7 @@
       "fraud detection from claim evidence"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-claims-investigation-and-evidence-review-expert-micro1-350",
     "first_seen": "2026-10-28T23:12:00.973029+00:00",
@@ -31456,7 +31573,7 @@
       "Accident quality auditing"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-vehicle-damage-and-condition-expert-micro1-355",
     "first_seen": "2026-10-28T23:12:00.973029+00:00",
@@ -31654,7 +31771,7 @@
       "Textile production"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-industrial-trades-and-maintenance-expert-micro1-358",
     "first_seen": "2026-10-28T23:12:00.973029+00:00",
@@ -32200,7 +32317,7 @@
       "Clinical Documentation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "inpatient-coder-micro1-369",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -33070,7 +33187,7 @@
       "Programming Skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-trainer-engineering-sciences-micro1-381",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -34074,7 +34191,7 @@
       "Programming Skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-trainer-ml-engineering-micro1-394",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -34443,7 +34560,7 @@
       "Model Failure Analysis & Experimentation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-coding-agent-research-evaluations-micro1-398",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -34543,7 +34660,7 @@
       "Copyright Law"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-entertainment-law-micro1-399",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -34623,7 +34740,7 @@
     ],
     "description": "**Role Type:** Contractor\n\n**Location:** US, Remote\n\nmicro1 is engaging Enrolled Agents and CPAs who actively prepare individual returns to participate in a project supporting a customer. In this role, you’ll apply your hands-on preparation expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required. Your domain knowledge is what matters.\n\n## Scope of Work\n\n- Prepare complete federal individual returns (Form 1040) from scratch under TY2025 rules, working through the worksheets, phase-outs, limitations, and carryovers by hand.\n- Write clear, concise preparer notes explaining how each figure on the return was derived, so that every number can be traced and reproduced.\n- Build realistic, self-contained tax scenarios involving complex returns, including self-employment, partnership and S-corporation K-1s, investments, and credits, specifying facts, dates, filing status, and expected results.\n- Review and evaluate AI-generated returns and computations for accuracy and completeness, flagging errors by severity (critical, secondary, minor).\n- Identify ambiguities, exceptions, and conflicts in the law or IRS guidance, and document them in structured written feedback within the digital review platform.\n- Experts and Adjudicators: strengthen and audit scenarios and reviews, and resolve disputed outcomes (see levels below).\n\n## Required Qualifications (all levels)\n\n- Active EA or CPA who currently prepares individual (1040) returns.\n- 3+ tax seasons on complex returns (Schedule C, K-1s, investments, credits), not mainly W-2 returns.\n- Fluency in TY2025 rules.\n- Ability to compute a full return by hand (worksheets, phase-outs, carryovers) and explain each number in clear written notes.\n- Strong written communication, with an emphasis on clarity, objectivity, and reproducibility.\n\n## Levels\n\n- **Contributor:** Meets the required qualifications above.\n- **Expert:** 5+ tax seasons. Able to audit and strengthen scenarios, making a task harder without making it vague. Trainer, reviewer, or QC background preferred. A careful, independent preparer who builds the return from scratch.\n- **Adjudicator:** 10+ years with review or sign-off responsibility. IRS exam, representation, or QC partner background preferred.\n\n## Preferred Experience (specialty areas)\n\n- Foreign tax credit and K-1 reporting\n- Small business: Schedule C, Section 179, QBI deduction\n- Investments and capital gains\n- Energy and education credits",
     "job_type": "Contract",
-    "date_posted": "2026-11-05T01:28:22+00:00",
+    "date_posted": "2026-12-14T06:28:21+00:00",
     "source": "micro1",
     "source_board": "micro1:referral",
     "source_job_id": "23e1f9ab-ca69-46a4-95a0-f780a96d6cf0",
@@ -34644,8 +34761,8 @@
       "written communication (clarity, objectivity, reproducibility)"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-04T13:29:40.070911+00:00",
-    "status": "closed",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
     "slug": "tax-preparer-individual-income-tax-form-1040-ty2025-ea-cpa-micro1-400",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -34708,8 +34825,7 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-02T23:08:41.075325+00:00",
-    "closed_at": "2026-12-05T13:43:09.342009+00:00"
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "CAD Modeling Specialist (SolveSpace)",
@@ -35317,7 +35433,7 @@
       "RL Workflows"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-research-engineering-micro1-410",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -35745,7 +35861,7 @@
       "Programming Skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-trainer-mathematics-statistics-micro1-416",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -36097,7 +36213,7 @@
       "time management"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "generalist-for-data-annotation-micro1-420",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -36373,7 +36489,7 @@
       "performance optimization"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-software-engineer-micro1-425",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -37328,7 +37444,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "tax-practitioner-federal-individual-income-tax-cpa-ea-tax-attorney-micro1-436",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -38325,7 +38441,7 @@
       "AI training"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-trainer-swe-micro1-451",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -38611,7 +38727,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "physics-expert-gravity-and-holography-micro1-455",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -38674,7 +38790,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Preventive Cardiologist",
@@ -38895,7 +39012,7 @@
       "guideline interpretation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "coding-author-micro1-460",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -38994,7 +39111,7 @@
       "Programming Skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-trainer-earth-environmental-sciences-micro1-461",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -39440,7 +39557,7 @@
       "Robotics Data & Evaluation Design"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-robotics-embodied-ai-research-micro1-467",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -39688,7 +39805,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "physics-expert-quantum-optics-and-atomic-physics-micro1-470",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -39751,7 +39868,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Materials Scientist (Nanoparticle Sizing & Lot Release)",
@@ -40569,7 +40687,7 @@
       "Programming Skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-trainer-physical-sciences-micro1-483",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -40995,7 +41113,7 @@
       "Trial & Appellate Advocacy"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-litigation-disputes-micro1-489",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -41852,7 +41970,7 @@
       "Programming Skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-trainer-life-sciences-micro1-499",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -42061,7 +42179,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "english-language-expert-philippines-micro1-501",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -42124,7 +42242,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Software Engineer (Principal), Eng-wide Architecture",
@@ -42289,7 +42408,7 @@
       "Programming & Coding Skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "computational-bioscience-expert-python-micro1-505",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -42391,7 +42510,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "english-language-expert-canada-micro1-506",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -42454,7 +42573,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Video Editor Specialist",
@@ -42683,7 +42803,7 @@
     ],
     "description": "**Job Title:** Software Engineer (Staff), Financial Platform & Infra\n\n**Job Type:** Full-time\n\n**Location**: Remote\n\n## The Role\nWe're looking for a Staff Software Engineer to architect and build our financial infrastructure from the ground up. You'll own the systems powering global payouts, payment processing, ledgering, reconciliation, and financial controls, ensuring every expert gets paid accurately and on time.\n\nThis is a highly hands-on, high-ownership role for an engineer who has previously designed and built financial systems at scale. You'll set the technical direction for our payments infrastructure, working closely with engineering, finance, operations, and leadership to build reliable systems that can support our next stage of growth.\n\n## What You'll Be Doing\n\n- Architect and build scalable financial infrastructure from scratch, owning the technical roadmap for global payments and payouts.\n- Design reliable, idempotent payment workflows across multiple currencies, payment rails, and providers, with safe retries and robust failure handling.\n- Build double-entry ledgering, reconciliation, and audit systems to ensure accurate tracking of financial transactions.\n- Integrate global payment providers, banking partners, and payout rails, including ACH, SEPA, SWIFT, and local payment networks.\n- Develop financial controls, monitoring, approval workflows, and fraud prevention mechanisms to safeguard money movement.\n- Design resilient, event-driven systems capable of handling provider outages, delayed settlements, failed transactions, and high transaction volumes.\n- Lead architectural decisions, technical design reviews, and complex migrations while maintaining payment accuracy and operational continuity.\n- Partner directly with founders, finance, and operations to translate complex financial requirements into reliable, scalable engineering solutions.\n- Establish engineering best practices for financial correctness, observability, incident response, and long-term platform reliability.\n\n## What We're Looking For\n\n- 8+ years of backend software engineering experience, including significant technical ownership of production financial systems.\n- Proven experience architecting and building payment, payout, or ledger infrastructure from scratch, taking systems from initial design through production and scale.\n- Deep understanding of payment processing, money movement, transaction lifecycles, idempotency, concurrency, and distributed systems.\n- Hands-on experience designing double-entry ledgers, financial reconciliation processes, and auditable transaction systems.\n- Experience integrating payment providers and banking infrastructure across multiple payment rails, currencies, and geographies.\n- Strong backend engineering skills in TypeScript or similar languages, with expertise in SQL, relational databases, and event-driven architectures.\n- Experience building highly reliable financial systems with robust failure handling, monitoring, security, and operational controls.\n- Strong understanding of financial data integrity, transaction consistency, and safe migrations of business-critical systems.\n- Demonstrated ability to independently own complex technical initiatives, make architectural decisions, and deliver production systems in fast-moving environments.\n- Excellent communication skills and the ability to collaborate effectively with engineering, finance, operations, and executive stakeholders.\n\n## Preferred Qualifications\n\n- Experience building global contractor payouts, payroll infrastructure, or cross-border payment platforms.\n- Familiarity with financial compliance requirements, including KYC/KYB, sanctions screening, tax documentation, and audit controls.\n- Experience scaling financial platforms to process millions of dollars monthly across multiple countries.\n- Familiarity with SOC 2, PCI DSS, or financial audit requirements.\n- Experience with stablecoin or crypto-based payment infrastructure.\n- Experience building internal finance tools, reconciliation dashboards, or payment operations platforms.\n- Experience leveraging AI coding agents and AI-assisted development workflows in production engineering.\n\nCompensation & Benefits Notice**\nThe national pay range for this full-time position is base salary of $200,000 –$260,000. All employees are eligible for equity compensation, and employees may also receive performance-based bonuses, dependent on role and subject to company policies. micro1 provides a comprehensive benefits package, including up to 100% reimbursement for health-insurance premiums, paid time off, a 401(K) plan with a company match, and additional benefits designed to support a high-performing, remote-first workforce.\n\nmicro1 is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex (including pregnancy, sexual orientation, or gender identity), national origin, age, disability, genetic information, veteran status, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance and/or a reasonable accommodation during the application process, reach out to support@micro1.ai.\n\nOur hiring process utilizes artificial intelligence tools to assist in candidate screening and assessment. Our AI tools are designed to complement, not replace, human decision-making.",
     "job_type": "Full-time",
-    "date_posted": "2026-11-13T09:23:48+00:00",
+    "date_posted": "2026-12-14T11:28:27+00:00",
     "source": "micro1",
     "source_board": "micro1:referral",
     "source_job_id": "92adefba-ef8c-4d8f-8eee-ed78c1c663b8",
@@ -42703,8 +42823,8 @@
       "Distributed Systems Reliability & Technical Ownership"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-11T12:51:42.860413+00:00",
-    "status": "closed",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
     "slug": "software-engineer-staff-financial-platform-infra-micro1-509",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -42767,8 +42887,7 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
-    "closed_at": "2026-12-13T14:12:01.691297+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
   },
   {
     "title": "Hindi Bilingual Expert",
@@ -42847,7 +42966,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "physics-expert-phd-postdoc-micro1-511",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -42910,7 +43029,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Principal Engineer / Professor — Technical Expert",
@@ -43041,7 +43161,7 @@
       "querying documentation gaps"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "medical-records-coder-micro1-514",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -43437,7 +43557,7 @@
       "collaboration"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "digital-designer-micro1-519",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -43904,7 +44024,7 @@
       "Securities Law"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-corporate-m-a-micro1-527",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -44344,7 +44464,7 @@
       "Digital Imaging"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "graphic-designer-micro1-531",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -44791,7 +44911,7 @@
       "Technical Leadership & Forward Deployment"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-forward-deployed-engineer-u-s-government-micro1-536",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -45381,7 +45501,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "english-language-expert-australia-new-zealand-micro1-543",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -45444,7 +45564,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Hematology Physician",
@@ -46190,7 +46311,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "english-language-expert-nigeria-micro1-553",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -46253,7 +46374,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Member of Technical Staff, Forward Deployed (US Gov)",
@@ -46289,7 +46411,7 @@
       "Distributed Systems"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-forward-deployed-us-gov-micro1-554",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -46784,7 +46906,7 @@
       "problem-solving"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "medical-chart-reviewer-micro1-563",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -46982,7 +47104,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "english-language-expert-india-micro1-566",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -47045,7 +47167,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "在宅ビデオ撮影スタッフ（日本）",
@@ -48235,7 +48358,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "english-language-expert-south-africa-micro1-583",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
     "applicant_countries": [
@@ -48298,7 +48421,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-10T13:00:13.873701+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Italian Bilingual Expert",
@@ -49161,7 +49285,7 @@
       "mentorship"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "godot-game-developer-micro1-596",
     "first_seen": "2026-11-14T13:01:00.494642+00:00",
@@ -49454,7 +49578,7 @@
       "Ambiguity & Async Execution"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "product-owner-micro1-600",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -49552,7 +49676,7 @@
       "Product Discovery"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "customer-experience-cx-specialist-micro1-601",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -49696,7 +49820,7 @@
       "Spanish Teaching"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "spanish-language-expert-latam-micro1-603",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -49795,7 +49919,7 @@
       "AI-Assisted Design Workflows"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ui-ux-designer-micro1-604",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -49895,7 +50019,7 @@
       "Household Tasks"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "at-home-video-recorder-micro1-605",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -49996,7 +50120,7 @@
       "Portuguese Teaching"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "portuguese-language-expert-portugal-micro1-606",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -50095,7 +50219,7 @@
       "Taréfas Domésticas"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "gravador-a-de-v-deos-com-smartphone-micro1-607",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -50298,7 +50422,7 @@
       "following instructions"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "professional-photographer-sony-a1-ii-remote-project-based-micro1-609",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -50398,7 +50522,7 @@
       "video recording"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "video-data-entry-specialist-latam-micro1-610",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -50505,7 +50629,7 @@
       "ai training (legal context)"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-research-attorney-micro1-611",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -50749,7 +50873,7 @@
       "Real Estate Transactions"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-property-law-micro1-614",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -50849,7 +50973,7 @@
       "Reservations"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "travel-operations-specialist-micro1-615",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -50945,7 +51069,7 @@
       "Biology"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "stem-expert-micro1-616",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -51046,7 +51170,7 @@
       "Portuguese Teaching"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "portuguese-language-expert-brazil-micro1-617",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -51287,7 +51411,7 @@
       "Machine Learning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "physionet-competitor-biomedical-signal-processing-ml-micro1-620",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -51393,7 +51517,7 @@
       "remote work"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "retail-customer-support-specialist-micro1-621",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -51494,7 +51618,7 @@
       "Data Modeling & Structured Dataset Management"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "e-commerce-data-catalog-specialist-micro1-622",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -51703,7 +51827,7 @@
       "technical documentation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "unreal-engine-developer-micro1-624",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -51803,7 +51927,7 @@
       "Product Evaluation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "professional-shopper-micro1-625",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -52015,7 +52139,7 @@
       "voice interaction training"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "airline-customer-service-specialist-micro1-627",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -52215,7 +52339,7 @@
       "Human Rights Litigation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-human-rights-law-micro1-629",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -52325,7 +52449,7 @@
       "remote work adaptability"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "telecommunications-customer-support-specialist-micro1-630",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -52425,7 +52549,7 @@
       "Smartphone"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "smartphone-video-recorder-micro1-631",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -52522,7 +52646,7 @@
       "Machine Learning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "machine-learning-researcher-micro1-632",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -52623,7 +52747,7 @@
       "Spanish Teaching"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "spanish-language-expert-mexico-micro1-633",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -52724,7 +52848,7 @@
       "Demand Forecasting"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "category-manager-micro1-634",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -52821,7 +52945,7 @@
       "Hardware"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "hardware-expert-micro1-635",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -52920,7 +53044,7 @@
       "Attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "at-home-video-recorder-latam-micro1-636",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53021,7 +53145,7 @@
       "French Teaching"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "french-language-expert-canada-micro1-637",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53132,7 +53256,7 @@
       "technology-driven analytical workflows"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "veterans-intelligence-expert-micro1-638",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53235,7 +53359,7 @@
       "Consumer Behavior Understanding"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "e-commerce-simulation-expert-micro1-639",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53334,7 +53458,7 @@
       "Estate Tax Planning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-estate-planning-law-micro1-640",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53439,7 +53563,7 @@
       "independent work"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "veterans-program-micro1-641",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53582,7 +53706,7 @@
       "Mechanical Engineering"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "mechanical-engineering-expert-micro1-643",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53683,7 +53807,7 @@
       "Dialect"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "french-language-expert-belgium-and-switzerland-micro1-644",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53788,7 +53912,7 @@
       "critical thinking"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "veterans-legal-and-human-rights-expert-micro1-645",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53885,7 +54009,7 @@
       "Machine Learning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ml-engineer-micro1-646",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -53989,7 +54113,7 @@
       "Mobile"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-agent-tester-micro1-647",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -54095,7 +54219,7 @@
       "cross-border or international legal knowledge"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-counsel-micro1-648",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -54196,7 +54320,7 @@
       "French Teaching"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "french-language-expert-france-micro1-649",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -54296,7 +54420,7 @@
       "Household Task"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "at-home-video-recorder-u-s-micro1-650",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -54396,7 +54520,7 @@
       "constructive feedback"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "visual-content-evaluator-micro1-651",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -54496,7 +54620,7 @@
       "Coding"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "competitive-data-scientist-kaggle-micro1-652",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -54597,7 +54721,7 @@
       "Spanish Teaching"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "spanish-language-expert-spain-micro1-653",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -54706,7 +54830,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "attorney-micro1-654",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -54815,7 +54939,7 @@
       "defense technology familiarity"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "veterans-combat-and-defense-expert-micro1-655",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -54912,7 +55036,7 @@
       "Machine Learning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "applied-scientists-machine-learning-micro1-656",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -55049,7 +55173,7 @@
       "Aerodynamics"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "aerodynamics-expert-micro1-658",
     "first_seen": "2026-11-20T12:20:06.607320+00:00",
@@ -55190,7 +55314,7 @@
       "C++"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "gpu-programming-software-engineer-micro1-660",
     "first_seen": "2026-11-21T15:44:37.977587+00:00",
@@ -55372,7 +55496,7 @@
       "WebGPU"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "cuda-engineering-expert-micro1-663",
     "first_seen": "2026-11-21T15:44:37.977587+00:00",
@@ -55514,7 +55638,7 @@
       "ai model evaluation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "medical-doctor-physician-mexico-only-micro1-665",
     "first_seen": "2026-11-21T15:44:37.977587+00:00",
@@ -55615,7 +55739,7 @@
       "Instrument Proficiency"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "music-teacher-micro1-666",
     "first_seen": "2026-11-21T15:44:37.977587+00:00",
@@ -55726,7 +55850,7 @@
       "simulation environments"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "robotics-data-collection-specialist-micro1-667",
     "first_seen": "2026-11-21T15:44:37.977587+00:00",
@@ -70944,7 +71068,7 @@
       "proof-of-delivery photo review"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "parcel-delivery-claims-specialist-micro1-1036",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -71045,7 +71169,7 @@
       "CNC Part Design"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "mechanical-design-engineer-semiconductor-vacuum-hardware-micro1-1037",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -71160,7 +71284,7 @@
       "providing structured feedback"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "growth-marketing-manager-micro1-1038",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -71261,7 +71385,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-training-data-contributor-college-students-micro1-1039",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -71361,7 +71485,7 @@
       "AI Agents & Workflow Automation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "marketing-operations-lead-micro1-1040",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -71565,7 +71689,7 @@
       "SolidWorks"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "optomechanical-design-engineer-precision-cnc-parts-remote-micro1-1042",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -71666,7 +71790,7 @@
       "Progressive Discipline"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "state-hr-equal-employment-opportunity-eeo-specialist-micro1-1043",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -71873,7 +71997,7 @@
       "collaborative teamwork"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "scientist-natural-sweetener-discovery-micro1-1045",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -71972,7 +72096,7 @@
       "Theorem Proving"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "mathlib-contributor-micro1-1046",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -72072,7 +72196,7 @@
       "Order & Payment Management"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "hospitality-worker-toast-pos-user-micro1-1047",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -72177,7 +72301,7 @@
       "or CATIA"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "mechanical-engineer-micro1-1048",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -72276,7 +72400,7 @@
       "Talent Operations"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "talent-support-specialist-micro1-1049",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -72375,7 +72499,7 @@
       "Problem framing"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "research-scientist-computer-science-computational-physics-micro1-1050",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -72477,7 +72601,7 @@
       "GS-0510"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "federal-budget-analyst-micro1-1051",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -72576,7 +72700,7 @@
       "Contents Identification"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "insurance-claims-expert-liability-and-property-micro1-1052",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -72682,7 +72806,7 @@
       "pre-purchase"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "vehicle-and-equipment-auction-inspector-micro1-1053",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -72782,7 +72906,7 @@
       "vehicle scene photography"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "parking-compliance-and-citation-review-specialist-micro1-1054",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -72882,7 +73006,7 @@
       "Product Development"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-legal-staff-legal-ai-product-lead-micro1-1055",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -73091,7 +73215,7 @@
       "problem-solving"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "polymer-scientist-plastics-additives-formulation-micro1-1057",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -73190,7 +73314,7 @@
       "Theorem Proving"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "lean-4-developer-micro1-1058",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -73291,7 +73415,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "dermatologist-micro1-1059",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -73391,7 +73515,7 @@
       "Mergers and Acquisitions"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "m-a-attorney-micro1-1060",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -73469,9 +73593,9 @@
       "AI Training",
       "Generalist"
     ],
-    "description": "## Role: Imagery Analyst (Drone & Maritime)\n**Role type:** Contractor, part-time or full-time\n**Location:** Remote (U.S.)\n\n## Opportunity Snapshot\n**Compensation:** $35 - $85 hourly\n**Volume:** Steady throughput expected; you set your own pace\n**Commitment:** Part-time or full-time, your schedule\n**Location:** Remote (U.S.)\n**Eligibility:** This role supports a U.S. Navy project. Under the terms of that federal contract, it requires U.S. citizenship and an active DoD Common Access Card (CAC). Applicants who don’t meet these contract requirements aren’t eligible for this project — but we run other annotation projects without them, so we’d still like to hear from you.\n**Your tasks:** Review and correct object labels on drone and maritime imagery\n\nWe're hiring imagery analysts for a U.S. Navy project that works with drone and maritime sensor imagery. The work is reviewing object labels that software generated on still images, fixing the wrong ones, and adding the objects it missed.\n\nThis project requires U.S. citizenship and an active DoD Common Access Card (CAC), both under the terms of the federal contract. If you don't meet these, you're not eligible for this project, but we run other annotation projects without these requirements and would still like to hear from you.\n\n## What you'll do\n\n- Review bounding boxes and labels on still drone and maritime imagery, and correct the ones that are wrong\n- Find and label objects the software missed\n- Apply the project's labeling guidelines the same way on every image\n- Work inside a secure Navy environment using the tools provided\n- Flag unclear cases to the team instead of guessing\n\n## What we're looking for\n\n- Active DoD CAC and U.S. citizenship (required)\n- Experience identifying objects in aerial, drone, satellite, maritime or thermal imagery, for example ships, boats, buoys or aircraft seen from above\n- Ability to tell similar objects apart and to explain why you made the call\n- Accuracy over long sessions of similar work\n- Experience reviewing or correcting labels, or doing bounding box annotation, is a plus\n- Comfortable learning new labeling software\n- Clear communication with the team when something is ambiguous\n\n## How the selection process works\n\n- Apply and answer the screening questions.\n- Complete the AI interview for this role. It's a spoken conversation about your experience with maritime and aerial imagery, and it's the most important step for moving forward, so please complete it as soon as you can after applying.\n- Profile review.\n- Onboarding with our Talent Ops team, who will get you set up.",
+    "description": "## Role: Imagery Analyst (Drone & Maritime)\n**Role type:** Contractor, part-time or full-time\n**Location:** Remote (U.S.)\n\n## Opportunity Snapshot\n**Compensation:** $35 - $85 hourly\n**Volume:** Steady throughput expected; you set your own pace\n**Commitment:** Part-time or full-time, your schedule\n**Location:** Remote (U.S.)\n**Eligibility:** U.S. citizenship and an active DoD Common Access Card (CAC). Applicants who don’t meet these contract requirements aren’t eligible for this project — but we run other annotation projects without them, so we’d still like to hear from you.\n\n**Your tasks:** Review and correct object labels on drone and maritime imagery\n\n## About the opportunity\nmicro1 is hiring imagery analysts for a customer project focused on AI evaluation, working with drone and maritime sensor imagery. The work is reviewing object labels that software generated on still images, fixing the wrong ones, and adding the objects it missed.\n\nWe also run other annotation projects with different requirements, and you're welcome to apply for those.\n\n## What you'll do\n\n- Review bounding boxes and labels on still drone and maritime imagery, and correct the ones that are wrong.\n- Find and label objects the software missed.\n- Apply the project's labeling guidelines the same way on every image.\n- Work inside a secure customer environment using the tools provided.\n- Flag unclear cases to the team instead of guessing.\n\nDo not share classified information, CUI, or non-public customer information at any stage, including your application and interview.\n\n## Required qualifications\n\n- Active DoD CAC.\n- Experience identifying objects in aerial, drone, satellite, maritime, or thermal imagery (for example ships, boats, buoys, or aircraft seen from above), or equivalent.\n- Ability to tell similar objects apart and to explain why you made the call.\n- Accuracy over long sessions of similar work.\n- Clear communication with the team when something is ambiguous.\n\n## Preferred qualifications\n\n- Experience reviewing or correcting labels, or doing bounding box annotation.\n- Comfort learning new labeling software.\n- Experience using AI assistants in your work (welcome, not required).\n\n## Application process\n\n- **Apply.** Submit your application and answer the screening questions.\n- **Complete the AI interview.** The AI interview is the default first step. It's a short, spoken conversation about your experience with maritime and aerial imagery and how you use AI tools at work. It's the most important step for moving forward, so please complete it soon after you apply. If you prefer a human interview, request one in your application.\n- **Review.** We review your interview and profile against the project needs, and confirm your credential status through the appropriate process.\n- **Onboarding.** If selected, our Talent Ops team will get you set up.\n\n## About micro1\nmicro1 is a data lab that connects professionals with opportunities to apply their expertise to customer projects. We work with specialists across fields such as engineering, finance, healthcare, and law to support AI labs and enterprises.",
     "job_type": "Contract",
-    "date_posted": "2026-11-25T17:14:22+00:00",
+    "date_posted": "2026-12-14T02:11:51+00:00",
     "source": "micro1",
     "source_board": "micro1:referral",
     "source_job_id": "313ccd2b-f8ef-4b33-a51b-6aed0715e19e",
@@ -73493,8 +73617,8 @@
       "Active CAC"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-09T12:42:56.721113+00:00",
-    "status": "closed",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
     "slug": "imagery-analyst-drone-maritime-micro1-1061",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
     "applicant_countries": [
@@ -73557,8 +73681,7 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-02T23:08:41.075325+00:00",
-    "closed_at": "2026-12-10T13:00:13.873701+00:00"
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Loading Supervisor and Cargo Inspector",
@@ -73597,7 +73720,7 @@
       "transport supervisor"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "loading-supervisor-and-cargo-inspector-micro1-1062",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -73697,7 +73820,7 @@
       "Enterprise Product Strategy & GTM"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "product-manager-enterprise-ai-micro1-1063",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -73799,7 +73922,7 @@
       "NEC/IPC/IMC codes"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-construction-trades-foreman-and-estimator-micro1-1064",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -73908,7 +74031,7 @@
       "campaign effectiveness analysis"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "marketing-analytics-lead-micro1-1065",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -74123,7 +74246,7 @@
       "omb regulatory review"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "federal-regulatory-analyst-micro1-1067",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -74225,7 +74348,7 @@
       "DPA's"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "general-counsel-micro1-1068",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -74335,7 +74458,7 @@
       "analytical thinking"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "social-and-community-lead-micro1-1069",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -74439,7 +74562,7 @@
       "Attention to Detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-product-tester-consumer-safety-security-micro1-1070",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -74544,7 +74667,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-uk-micro1-1071",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -74649,7 +74772,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-south-korea-micro1-1072",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -74857,7 +74980,7 @@
       "GS-0260"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "federal-hr-equal-employment-opportunity-eeo-specialist-micro1-1074",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -74958,7 +75081,7 @@
       "written communication (clarity, objectivity, reproducibility)"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "tax-expert-ea-cpa-micro1-1075",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -75174,7 +75297,7 @@
       "Corporate records"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-legal-staff-senior-corporate-counsel-micro1-1077",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -75301,7 +75424,7 @@
       "nvidia rtx gpu"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "simulation-engineer-physics-calibration-sim-to-real-validation-micro1-1078",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -75410,7 +75533,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "communications-design-expert-micro1-1079",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -75510,7 +75633,7 @@
       "written communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "intelligence-surveillance-expert-ukraine-micro1-1080",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -75616,7 +75739,7 @@
       "collaboration"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "federal-labor-employee-relations-specialist-micro1-1081",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -75722,7 +75845,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "generalist-micro1-1082",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -75821,7 +75944,7 @@
       "engineer"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "engineering-education-practitioner-learning-assessment-specialist-micro1-1083",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -75921,7 +76044,7 @@
       "report writing"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "intelligence-surveillance-expert-eu-micro1-1084",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76023,7 +76146,7 @@
       "Product Recommendations"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "travel-agent-micro1-1085",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76124,7 +76247,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ophthalmologist-micro1-1086",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76225,7 +76348,7 @@
       "Incident Response"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "federal-it-specialist-security-systems-micro1-1087",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76325,7 +76448,7 @@
       "written communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "intelligence-surveillance-expert-uk-micro1-1088",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76427,7 +76550,7 @@
       "DPA's"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "lawyer-micro1-1089",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76527,7 +76650,7 @@
       "Grant Management"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "federal-grants-specialist-micro1-1090",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76628,7 +76751,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "endocrinologist-micro1-1091",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76742,7 +76865,7 @@
       "Uniform Guidance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "government-expert-federal-state-remote-u-s-micro1-1092",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76841,7 +76964,7 @@
       "Taréficas Domésticas"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "gravador-a-de-v-deos-em-casa-micro1-1093",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -76941,7 +77064,7 @@
       "GS-1801"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "federal-special-agent-micro1-1094",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -77042,7 +77165,7 @@
       "Protocol fidelity"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "life-sciences-research-assistant-micro1-1095",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -77143,7 +77266,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "physician-expert-panel-micro1-1096",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -77249,7 +77372,7 @@
       "combat operations assessment"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-micro1-1097",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -77447,7 +77570,7 @@
       "Theorem Proving"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "math-programmer-lean-4-micro1-1099",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -77549,7 +77672,7 @@
       "DPA's"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-counsel-micro1-1100",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -77655,7 +77778,7 @@
       "product performance evaluation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "formulation-scientist-consumer-household-products-micro1-1101",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -77759,7 +77882,7 @@
       "Image annotation QA"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "industrial-parts-and-quoting-specialist-micro1-1102",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -77862,7 +77985,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "oncologist-micro1-1103",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -77964,7 +78087,7 @@
       "RFP"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "state-procurement-specialist-remote-u-s-micro1-1104",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -78077,7 +78200,7 @@
       "remote collaboration"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "clinical-health-domain-expert-micro1-1105",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -78181,7 +78304,7 @@
       "feedback delivery"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "software-engineer-micro1-1106",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -78281,7 +78404,7 @@
       "english written communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "intelligence-surveillance-expert-south-korea-micro1-1107",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -78382,7 +78505,7 @@
       "Tech Troubleshooting"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "electronics-sales-associate-micro1-1108",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -78488,7 +78611,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "psychology-phd-micro1-1109",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -78698,7 +78821,7 @@
       "Attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "cam-programmer-autodesk-fusion-micro1-1111",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -78799,7 +78922,7 @@
       "verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "radiation-oncologist-micro1-1112",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -78905,7 +79028,7 @@
       "feedback and communication skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "obstetrics-and-gynecology-ob-gyn-physician-micro1-1113",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -79010,7 +79133,7 @@
       "creating client-facing deliverables"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "data-scientist-micro1-1114",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -79112,7 +79235,7 @@
       "DPA's"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "transactional-attorney-micro1-1115",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -79218,7 +79341,7 @@
       "written and verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "critical-care-physician-intensivist-micro1-1116",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -79333,7 +79456,7 @@
       "remote collaboration"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "inpatient-facility-coder-micro1-1117",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -79438,7 +79561,7 @@
       "clear written and verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "infectious-disease-physician-micro1-1118",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -79544,7 +79667,7 @@
       "patient care experience"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "clinical-psychologist-micro1-1119",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -79655,7 +79778,7 @@
       "clear written and verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "general-surgeon-micro1-1120",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -79858,7 +79981,7 @@
       "SolidWorks"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "mechanical-design-engineer-robotics-cnc-parts-remote-micro1-1122",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80059,7 +80182,7 @@
       "Tax Review"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-tax-reviewer-micro1-1124",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80160,7 +80283,7 @@
       "remote collaboration"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "psychiatrist-micro1-1125",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80265,7 +80388,7 @@
       "english proficiency"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-ukraine-micro1-1126",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80371,7 +80494,7 @@
       "communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "federal-government-auditor-micro1-1127",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80474,7 +80597,7 @@
       "POMS"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "state-disability-benefits-claims-specialist-remote-micro1-1128",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80575,7 +80698,7 @@
       "clear written communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "psychiatrist-micro1-1129",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80676,7 +80799,7 @@
       "- Retail Operations"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "grocery-store-associate-micro1-1130",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80782,7 +80905,7 @@
       "wildfire"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "property-claims-and-disaster-inspector-micro1-1131",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80881,7 +81004,7 @@
       "GS-0105"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "social-security-claims-specialist-remote-micro1-1132",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -80981,7 +81104,7 @@
       "Contract Negotiations"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "funds-attorney-micro1-1133",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -81185,7 +81308,7 @@
       "MLOps"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "forward-deployed-engineer-micro1-1135",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -81285,7 +81408,7 @@
       "5-axis"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "5-axis-mill-turn-cam-expert-autodesk-fusion-micro1-1136",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -81415,7 +81538,7 @@
       "nvidia rtx gpu"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "technical-3d-artist-simulation-ready-assets-digital-twins-micro1-1137",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -81516,7 +81639,7 @@
       "Plans Examination"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-fire-officer-and-pre-incident-plan-reviewer-micro1-1138",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -81616,7 +81739,7 @@
       "Fusion 360"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "manufacturing-specialist-fusion360-cam-micro1-1139",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -81717,7 +81840,7 @@
       "risk mitigation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "fleet-safety-dashcam-event-reviewer-micro1-1140",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -81817,7 +81940,7 @@
       "Computational rigor"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "distinguished-researcher-research-program-micro1-1141",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -81923,7 +82046,7 @@
       "treatment planning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "licensed-mental-health-clinician-micro1-1142",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82025,7 +82148,7 @@
       "Travel Products"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "procurement-clerk-micro1-1143",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82136,7 +82259,7 @@
       "feedback delivery"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "product-and-commercial-marketing-lead-micro1-1144",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82241,7 +82364,7 @@
       "factual accuracy assessment"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-eu-micro1-1145",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82342,7 +82465,7 @@
       "analytical skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "marketing-director-micro1-1146",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82445,7 +82568,7 @@
       "ISDAs"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "junior-transactional-attorney-micro1-1147",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82556,7 +82679,7 @@
       "scenario development"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "program-analyst-federal-agency-experience-micro1-1148",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82657,7 +82780,7 @@
       "Communicating findings to a non-technical audience"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "statistician-micro1-1149",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82759,7 +82882,7 @@
       "machined components"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "mechanical-design-engineer-aerospace-cnc-parts-micro1-1150",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82860,7 +82983,7 @@
       "GS-0996"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "va-claims-specialist-remote-micro1-1151",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -82963,7 +83086,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "internal-medicine-physician-micro1-1152",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -83064,7 +83187,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "nephrologist-micro1-1153",
     "first_seen": "2026-12-02T23:08:41.075325+00:00",
@@ -83379,7 +83502,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "inpatient-medical-coder-micro1-1156",
     "first_seen": "2026-12-03T12:40:05.039659+00:00",
@@ -83479,7 +83602,7 @@
       "written communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "geopolitical-risk-advisor-micro1-1157",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -83586,7 +83709,7 @@
       "developing legal assignments"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "federal-civil-litigation-attorney-micro1-1158",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -83691,7 +83814,7 @@
       "quality assurance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "technical-recruiter-talent-acquisition-specialist-micro1-1159",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -83791,7 +83914,7 @@
       "written determinations"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "freight-damage-claims-examiner-micro1-1160",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -83891,7 +84014,7 @@
       "written communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-training-and-readiness-advisor-micro1-1161",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -83991,7 +84114,7 @@
       "service reports"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "elevator-and-escalator-adjuster-micro1-1162",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -84197,7 +84320,7 @@
       "critical thinking"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "defense-analyst-micro1-1164",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -84294,7 +84417,7 @@
       "Materials Science"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "materials-science-expert-micro1-1165",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -84402,7 +84525,7 @@
       "ai governance (nice to have)"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-legal-advisor-micro1-1166",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -84466,7 +84589,7 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-04T13:29:40.070911+00:00"
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "GRC Engineer",
@@ -84504,7 +84627,7 @@
       "security framework implementation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "grc-engineer-micro1-1167",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -84614,7 +84737,7 @@
       "market alignment analysis"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-book-editor-micro1-1168",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -84720,7 +84843,7 @@
       "ethical practice"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "remote-licensed-therapist-micro1-1169",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -84830,7 +84953,7 @@
       "remote collaboration"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "intelligence-agency-officer-micro1-1170",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -84935,7 +85058,7 @@
       "content evaluation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "humanitarian-aid-representative-micro1-1171",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -85035,7 +85158,7 @@
       "technical writing"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "national-security-technology-expert-micro1-1172",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -85140,7 +85263,7 @@
       "interagency coordination"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "civilian-intelligence-agency-expert-u-s-allied-government-micro1-1173",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -85250,7 +85373,7 @@
       "performance profiling"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "large-codebases-and-frameworks-swe-micro1-1174",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -85355,7 +85478,7 @@
       "scenario evaluation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "intelligence-operations-collection-expert-micro1-1175",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -85459,7 +85582,7 @@
       "PyTorch"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "computational-neuroscientist-ai-training-micro1-1176",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -85559,7 +85682,7 @@
       "inspection reports"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "protective-coatings-inspector-micro1-1177",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -85670,7 +85793,7 @@
       "written communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "orthopedic-surgery-micro1-1178",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -85779,7 +85902,7 @@
       "AI training"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "workflows-and-integrations-swe-micro1-1179",
     "first_seen": "2026-12-04T13:29:40.070911+00:00",
@@ -85990,7 +86113,7 @@
       "written and verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "geriatric-medicine-physician-geriatrician-micro1-1181",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -86100,7 +86223,7 @@
       "critical thinking"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-japanese-speaking-micro1-1182",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -86202,7 +86325,7 @@
       "React"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "software-engineer-web-marketing-micro1-1183",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -86307,7 +86430,7 @@
       "cross-functional team collaboration"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-portuguese-speaking-micro1-1184",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -86407,7 +86530,7 @@
       "analytical quality assurance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-expert-japanese-speaking-micro1-1185",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -86517,7 +86640,7 @@
       "structured analytical methodologies"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-surveillance-expert-french-speaking-micro1-1186",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -86632,7 +86755,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-expert-spanish-speaking-micro1-1187",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -86741,7 +86864,7 @@
       "knowledge of polish and allied military practices"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-polish-speaking-micro1-1188",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -86846,7 +86969,7 @@
       "factual accuracy assessment"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-surveillance-expert-micro1-1189",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -86964,7 +87087,7 @@
       "all-source intelligence"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-expert-portuguese-speaking-micro1-1190",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -87074,7 +87197,7 @@
       "ai training data contribution"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-spanish-speaking-micro1-1191",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -87182,7 +87305,7 @@
       "interest in artificial intelligence in medicine"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "otolaryngologist-ent-physician-micro1-1192",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -87283,7 +87406,7 @@
       "Attention to Detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-video-evaluator-micro1-1193",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -87384,7 +87507,7 @@
       "Contract Drafting"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "derivatives-counsel-micro1-1194",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -87486,7 +87609,7 @@
       "React"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "software-engineer-web-marketing-micro1-1195",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -87587,7 +87710,7 @@
       "CNC"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "autodesk-fusion-cam-expert-micro1-1196",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -87696,7 +87819,7 @@
       "Russian language fluency"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-surveillance-expert-russian-speaking-micro1-1197",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -87797,7 +87920,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "architect-micro1-1198",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -87902,7 +88025,7 @@
       "factual accuracy assessment"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-micro1-1199",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -88013,7 +88136,7 @@
       "identification of unsafe clinical recommendations"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "rheumatologist-micro1-1200",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -88130,7 +88253,7 @@
       "critical thinking"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-expert-polish-speaking-micro1-1201",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -88236,7 +88359,7 @@
       "after-action review"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-french-speaking-micro1-1202",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -88338,7 +88461,7 @@
       "DPA's"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "lawyer-micro1-1203",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -88438,7 +88561,7 @@
       "HTML"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-webflow-developer-micro1-1204",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -88540,7 +88663,7 @@
       "russian language proficiency"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-russian-speaking-micro1-1205",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -88646,7 +88769,7 @@
       "after-action review"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-mandarin-chinese-speaking-micro1-1206",
     "first_seen": "2026-12-05T13:43:09.342009+00:00",
@@ -88747,7 +88870,7 @@
       "ai tools for creative workflows"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "creative-professional-domain-expert-micro1-1207",
     "first_seen": "2026-12-06T13:18:58.272177+00:00",
@@ -88898,7 +89021,7 @@
       "notion administration"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "it-operations-engineer-micro1-1209",
     "first_seen": "2026-12-06T13:18:58.272177+00:00",
@@ -88999,7 +89122,7 @@
       "verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "teacher-us-can-based-micro1-1210",
     "first_seen": "2026-12-06T13:18:58.272177+00:00",
@@ -89100,7 +89223,7 @@
       "verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "social-work-community-services-professional-domain-expert-micro1-1211",
     "first_seen": "2026-12-06T13:18:58.272177+00:00",
@@ -89211,7 +89334,7 @@
       "data-driven decision making"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "independent-consultant-entrepreneur-sales-marketing-business-strategy-domain-expert-micro1-1212",
     "first_seen": "2026-12-06T13:18:58.272177+00:00",
@@ -89352,7 +89475,7 @@
       "Smartphone"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "gravador-a-de-v-deos-com-smartphone-micro1-1214",
     "first_seen": "2026-12-06T13:18:58.272177+00:00",
@@ -89458,7 +89581,7 @@
       "remote collaboration"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "regulatory-affairs-specialist-micro1-1215",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -89559,7 +89682,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "hospitalist-physician-locum-tenens-micro1-1216",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -89661,7 +89784,7 @@
       "Objective Standards for Legal Work"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "attorney-legal-research-and-analysis-expert-micro1-1217",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -89762,7 +89885,7 @@
       "Clinical Documentation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "family-medicine-hospitalist-micro1-1218",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -89863,7 +89986,7 @@
       "FastAPI"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "ai-ml-engineer-internal-platforms-micro1-1219",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -89969,7 +90092,7 @@
       "remote work proficiency"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "pathologist-micro1-1220",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -90076,7 +90199,7 @@
       "Dots"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "business-professional-enterprise-ai-agent-testing-micro1-1221",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -90182,7 +90305,7 @@
       "bluebook"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paralegal-and-law-school-students-micro1-1222",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -90294,7 +90417,7 @@
       "intelligence standards assessment"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-expert-usfk-veterans-micro1-1223",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -90399,7 +90522,7 @@
       "joint operations knowledge"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-usfk-veterans-micro1-1224",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -90515,7 +90638,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "biostatistician-micro1-1225",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -90616,7 +90739,7 @@
       "Internal Medicine"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "internal-medicine-hospitalist-micro1-1226",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -90725,7 +90848,7 @@
       "Russian language fluency"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-surveillance-expert-romanian-speaking-micro1-1227",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -90825,7 +90948,7 @@
       "Contract Review"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "contract-attorney-micro1-1228",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -90936,7 +91059,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "pharmacovigilance-expert-micro1-1229",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -91033,7 +91156,7 @@
       "Attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "data-annotator-micro1-1230",
     "first_seen": "2026-12-09T12:42:56.721113+00:00",
@@ -91139,7 +91262,7 @@
       "after-action review"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-operations-expert-german-speaking-micro1-1231",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -91240,7 +91363,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "pediatrician-micro1-1232",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -91341,7 +91464,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "neurologist-micro1-1233",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -91428,7 +91551,7 @@
     "field_label": "Specialist",
     "source_url": "https://prod-api.micro1.ai/api/v1/job/portal/referral/<referral>/jobs",
     "hourly_min": 120.0,
-    "hourly_max": 200.0,
+    "hourly_max": 250.0,
     "referral_reward": 1000.0,
     "is_referral": true,
     "openings": 10,
@@ -91444,7 +91567,7 @@
       "Operations Research"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "spectrum-auction-strategist-auction-expert-micro1-1234",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -91543,7 +91666,7 @@
       "Figma"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-designer-micro1-1235",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -91643,7 +91766,7 @@
       "Control Validation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "member-of-technical-staff-vulnerability-researcher-micro1-1236",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -91746,7 +91869,7 @@
       "Verbal communication"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "cardiologist-micro1-1237",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -91966,7 +92089,7 @@
       "all-source intelligence"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-analysis-expert-german-speaking-micro1-1239",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -92482,7 +92605,7 @@
       "Consulting"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "executive-presentation-strategy-expert-business-technical-micro1-1244",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -92888,7 +93011,7 @@
       "structured evaluation rubric development"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-analysis-expert-korean-speaking-micro1-1248",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -93292,7 +93415,7 @@
       "Tax 2025"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "us-taxpayer-redacted-2025-tax-return-paid-micro1-1252",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -93495,7 +93618,7 @@
       "privacy and consent compliance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "video-data-collector-insta360-x-series-micro1-1254",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -93696,7 +93819,7 @@
       "One-time paid task"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "generalist-us-tax-payer-micro1-1256",
     "first_seen": "2026-12-10T13:00:13.873701+00:00",
@@ -93899,7 +94022,7 @@
       "following instructions"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "photographer-australia-and-new-zealand-only-micro1-1258",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94000,7 +94123,7 @@
       "Corporate Governance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-emerging-company-venture-capital-micro1-1259",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94101,7 +94224,7 @@
       "Data Annotation and Quality Assurance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-legal-operations-support-micro1-1260",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94202,7 +94325,7 @@
       "Military Administrative Law"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-military-law-micro1-1261",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94303,7 +94426,7 @@
       "Legal Malpractice"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-legal-ethics-micro1-1262",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94402,7 +94525,7 @@
       "Forensic Reconstruction"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "cybersecurity-expert-micro1-1263",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94503,7 +94626,7 @@
       "Privacy and Consent Compliance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "video-data-collector-insta360-x5-or-x6-series-micro1-1264",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94604,7 +94727,7 @@
       "Spanish"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-spain-micro1-1265",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94703,7 +94826,7 @@
       "Programmins & Coding Skills"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "media-programmer-audio-video-graphics-3d-micro1-1266",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94802,7 +94925,7 @@
       "Commodity Trading Agreements"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-commodities-trading-law-micro1-1267",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -94903,7 +95026,7 @@
       "privacy and consent compliance"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "video-data-collector-insta360-x-series-india-singapore-south-africa-based-micro1-1268",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -95003,7 +95126,7 @@
     ],
     "source_verified": true,
     "last_verified": "2026-12-13T14:12:01.691297+00:00",
-    "status": "active",
+    "status": "closed",
     "slug": "paid-data-sourcing-opportunity-for-us-taxpayers-micro1-1269",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
     "applicant_countries": [
@@ -95066,7 +95189,8 @@
       "Ghana",
       "Ethiopia"
     ],
-    "details_fetched_at": "2026-12-13T14:12:01.691297+00:00"
+    "details_fetched_at": "2026-12-13T14:12:01.691297+00:00",
+    "closed_at": "2026-12-14T13:33:36.085998+00:00"
   },
   {
     "title": "Legal Expert (Securities Law)",
@@ -95103,7 +95227,7 @@
       "Securities Enforcement"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-securities-law-micro1-1270",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -95214,7 +95338,7 @@
       "attention to detail"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "inpatient-coder-ccs-cic-micro1-1271",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -95315,7 +95439,7 @@
       "following instructions"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "photographer-japan-south-korea-only-micro1-1272",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -95414,7 +95538,7 @@
       "Swaps and Options"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-derivatives-micro1-1273",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -95515,7 +95639,7 @@
       "International Humanitarian & Trade Law"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-public-international-law-micro1-1274",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -95616,7 +95740,7 @@
       "following instructions"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "photographer-sony-a1-ii-or-a7r-vi-remote-project-based-micro1-1275",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -95717,7 +95841,7 @@
       "Legal Research and Writing"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-capital-markets-law-micro1-1276",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -95818,7 +95942,7 @@
       "Commercial Space Licensing"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-space-law-micro1-1277",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -95919,7 +96043,7 @@
       "English"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-us-micro1-1278",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -96020,7 +96144,7 @@
       "Thai"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-thailand-micro1-1279",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -96121,7 +96245,7 @@
       "Apple Computer"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "musician-micro1-1280",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -96222,7 +96346,7 @@
       "Legal Research and Writing"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-bankruptcy-law-micro1-1281",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -96323,7 +96447,7 @@
       "Tribal Commercial & Natural Resources Law"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-american-indian-law-micro1-1282",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -96421,7 +96545,7 @@
       "Legal Research and Statutory Interpretation"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-animal-law-micro1-1283",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -96522,7 +96646,7 @@
       "Hindi"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-india-micro1-1284",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -96623,7 +96747,7 @@
       "English"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-south-africa-micro1-1285",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -96727,7 +96851,7 @@
       "PowerPoint"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "software-engineering-specialist-micro1-1286",
     "first_seen": "2026-12-11T12:51:42.860413+00:00",
@@ -96830,7 +96954,7 @@
       "Business Writing"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "management-consultant-micro1-1287",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -96930,7 +97054,7 @@
       "Time management"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "community-manager-micro1-1288",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97038,7 +97162,7 @@
       "Nest.js"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "full-stack-developer-micro1-1289",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97139,7 +97263,7 @@
       "Mandarin Chinese"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "mandarin-speaking-paid-video-recording-opportunity-us-micro1-1290",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97244,7 +97368,7 @@
       "Presentatin Design"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "go-to-market-specialist-gtm-micro1-1291",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97348,7 +97472,7 @@
       "iOS Development"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "software-developer-micro1-1292",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97449,7 +97573,7 @@
       "French"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-france-micro1-1293",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97552,7 +97676,7 @@
       "Consumer Hardware"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-mechanical-design-engineer-consumer-hardware-micro1-1294",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97653,7 +97777,7 @@
       "Japanese"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-japan-micro1-1295",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97754,7 +97878,7 @@
       "German"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-germany-micro1-1296",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97855,7 +97979,7 @@
       "English"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-uk-micro1-1297",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -97956,7 +98080,7 @@
       "Land Use & Zoning"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "legal-expert-local-public-agency-micro1-1298",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98058,7 +98182,7 @@
       "Aerospace"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "aerospace-design-lead-machined-parts-and-gd-t-micro1-1299",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98159,7 +98283,7 @@
       "Mentorship"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-intelligence-analyst-east-asia-eastern-europe-micro1-1300",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98260,7 +98384,7 @@
       "Mexico"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-mexico-micro1-1301",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98358,7 +98482,7 @@
       "ISED auctions"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "auction-expert-msc-or-phd-micro1-1302",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98459,7 +98583,7 @@
       "Korean"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "korean-speaking-paid-video-recording-opportunity-us-micro1-1303",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98567,7 +98691,7 @@
       "Analytics Reporting"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "data-science-specialist-micro1-1304",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98674,7 +98798,7 @@
       "Account Management"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "sales-specialist-micro1-1305",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98775,7 +98899,7 @@
       "SolidWorks"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "senior-mechanical-design-engineer-robotics-machined-components-micro1-1306",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98874,7 +98998,7 @@
       "React"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "frontend-engineer-micro1-1307",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -98971,7 +99095,7 @@
       "Backend Developement"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "backend-engineer-micro1-1308",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -99079,7 +99203,7 @@
       "spanish - professional fluency"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "military-intelligence-expert-spanish-speaking-micro1-1309",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -99180,7 +99304,7 @@
       "Vietnamese"
     ],
     "source_verified": true,
-    "last_verified": "2026-12-13T14:12:01.691297+00:00",
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
     "status": "active",
     "slug": "paid-video-recording-opportunity-vietnam-micro1-1310",
     "first_seen": "2026-12-13T14:12:01.691297+00:00",
@@ -99245,5 +99369,602 @@
       "Ethiopia"
     ],
     "details_fetched_at": "2026-12-13T14:12:01.691297+00:00"
+  },
+  {
+    "title": "Legal Expert (Food and Drug Law)",
+    "company": "micro1",
+    "apply_url": "https://jobs.micro1.ai/post/1af21ae6-d6e2-48b0-ba6a-733bf084d7c5?referralCode=f6cf7f5c-2a5b-4156-ac3e-e6dc8329426d&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+    "location": "Remote",
+    "is_remote": true,
+    "salary_min": 0,
+    "salary_max": 0,
+    "tags": [
+      "AI Training"
+    ],
+    "description": "Role Title: Legal Expert (Food and Drug Law)\n\nRole Type: Contractor\n\nLocation: Remote\n\nmicro1 is engaging Legal Experts specializing in Food and Drug Law to support a customer's project focused on regulatory compliance and legal analysis. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\n\nScope of Work\n\n- Review and annotate legal documents, regulatory filings, and product labeling materials relevant to FDA-regulated industries.\n- Evaluate AI-generated responses to real-life legal queries involving the Food, Drug, and Cosmetic Act (FDCA), medical device approvals, food safety, and other regulatory topics.\n- Draft concise explanations or critiques to clarify complex legal concepts and identify nuanced compliance issues for AI learning purposes.\n- Conduct detailed legal research on FDA, Health Canada, and other North American regulatory requirements as they pertain to food, drugs, biologics, medical devices, dietary supplements, and recalls.\n- Collaborate with project stakeholders by providing written and verbal feedback on AI outputs to ensure accuracy, regulatory fidelity, and practical applicability.\n- Contribute to the creation of training materials and evaluation guidelines that reflect current regulatory standards and enforcement trends.\n\nPreferred Qualifications\n\n- Active admission to a US state bar or a Canadian law society, with practice authority in the US or Canada.\n- At least 3 years of recent experience advising on FDA or Health Canada regulatory matters, including product approvals/clearances, labeling, advertising, and compliance enforcement.\n- Proven expertise in interpreting and applying the FDCA, FSMA, and related food and drug safety regulations.\n- Advanced skills in legal writing, research, and the review of technical labeling content.\n- Demonstrated ability to communicate complex regulatory concepts clearly, both in writing and verbally.\n- Experience supporting legal or compliance initiatives in pharmaceutical, biotechnology, medical device, or food industries.\n- Familiarity with issues specific to dietary supplements, food safety modernization, product recalls, or cross-border regulatory compliance is a plus.",
+    "job_type": "Contract",
+    "date_posted": "2026-12-13T21:09:51+00:00",
+    "source": "micro1",
+    "source_board": "micro1:referral",
+    "source_job_id": "1af21ae6-d6e2-48b0-ba6a-733bf084d7c5",
+    "field": "other",
+    "field_label": "Specialist",
+    "source_url": "https://prod-api.micro1.ai/api/v1/job/portal/referral/<referral>/jobs",
+    "hourly_min": 80.0,
+    "hourly_max": 180.0,
+    "referral_reward": 1000.0,
+    "is_referral": true,
+    "openings": 1,
+    "high_demand": false,
+    "skills": [
+      "FDA Regulation",
+      "Regulatory Compliance",
+      "Product Labeling",
+      "Legal Writing",
+      "Legal Research"
+    ],
+    "source_verified": true,
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
+    "slug": "legal-expert-food-and-drug-law-micro1-1311",
+    "first_seen": "2026-12-14T13:33:36.085998+00:00",
+    "applicant_countries": [
+      "Bangladesh",
+      "Hong Kong",
+      "India",
+      "Indonesia",
+      "Japan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Malaysia",
+      "Pakistan",
+      "Philippines",
+      "Singapore",
+      "Sri Lanka",
+      "Taiwan",
+      "Thailand",
+      "Uzbekistan",
+      "Vietnam",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Italy",
+      "Netherlands",
+      "Portugal",
+      "Russia",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Mexico",
+      "Peru",
+      "Algeria",
+      "Bahrain",
+      "Egypt",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Lebanon",
+      "Libya",
+      "Morocco",
+      "Oman",
+      "Palestine",
+      "Qatar",
+      "Saudi Arabia",
+      "Tunisia",
+      "United Arab Emirates",
+      "United States",
+      "Canada",
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ghana",
+      "Ethiopia"
+    ],
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
+  },
+  {
+    "title": "Legal Expert (Sports Law)",
+    "company": "micro1",
+    "apply_url": "https://jobs.micro1.ai/post/1f9bee1a-cdd2-48f6-998b-9cb431d5d009?referralCode=f6cf7f5c-2a5b-4156-ac3e-e6dc8329426d&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+    "location": "Remote",
+    "is_remote": true,
+    "salary_min": 0,
+    "salary_max": 0,
+    "tags": [
+      "AI Training"
+    ],
+    "description": "Role Title: Legal Expert (Sports Law)\n\nRole Type: Contractor\n\nLocation: Remote\n\nmicro1 is engaging Legal Experts (Sports Law) to contribute to a customer project focused on advancing AI capabilities in legal reasoning. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\n\nScope of Work\n\n- Analyze and respond to complex, real-world sports law scenarios, providing insights rooted in practical legal experience.\n- Draft and review sports-related contracts, such as athlete representation, player agreements, team or league contracts, and sponsorship or venue deals for AI system evaluation.\n- Assess NCAA compliance situations and NIL (name, image, likeness) questions, ensuring regulatory accuracy in AI outputs.\n- Conduct and summarize legal research on U.S. and Canadian sports statutes, disciplinary proceedings, and sports arbitration cases.\n- Evaluate AI-generated legal content for factual accuracy, legal reasoning, and clarity in both written and verbal formats.\n- Collaborate with product and technical teams through remote communication to clarify legal concepts as needed.\n\nPreferred Qualifications\n\n- Active license to practice law in a U.S. state or Canadian province and based in the U.S. or Canada.\n- Minimum of 3 years’ experience providing legal services in sports law contexts, such as athlete representation, player contracts, or league matters.\n- In-depth knowledge of NCAA compliance, NIL regulations, sponsorship agreements, and sports arbitration processes.\n- Exceptional abilities in legal research, contract negotiation, and legal writing specific to sports law.\n- Demonstrated expertise in evaluating and summarizing complex legal scenarios with precision.\n- Strong verbal and written communication skills for remote collaboration and feedback.\n- Experience advising on team, league, or athlete issues in the U.S. or Canadian sports landscape is highly valued.",
+    "job_type": "Contract",
+    "date_posted": "2026-12-13T21:08:09+00:00",
+    "source": "micro1",
+    "source_board": "micro1:referral",
+    "source_job_id": "1f9bee1a-cdd2-48f6-998b-9cb431d5d009",
+    "field": "other",
+    "field_label": "Specialist",
+    "source_url": "https://prod-api.micro1.ai/api/v1/job/portal/referral/<referral>/jobs",
+    "hourly_min": 80.0,
+    "hourly_max": 180.0,
+    "referral_reward": 1000.0,
+    "is_referral": true,
+    "openings": 1,
+    "high_demand": false,
+    "skills": [
+      "Sports Law",
+      "Contract Negotiation",
+      "NCAA Compliance",
+      "Legal Writing",
+      "Legal Research"
+    ],
+    "source_verified": true,
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
+    "slug": "legal-expert-sports-law-micro1-1312",
+    "first_seen": "2026-12-14T13:33:36.085998+00:00",
+    "applicant_countries": [
+      "Bangladesh",
+      "Hong Kong",
+      "India",
+      "Indonesia",
+      "Japan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Malaysia",
+      "Pakistan",
+      "Philippines",
+      "Singapore",
+      "Sri Lanka",
+      "Taiwan",
+      "Thailand",
+      "Uzbekistan",
+      "Vietnam",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Italy",
+      "Netherlands",
+      "Portugal",
+      "Russia",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Mexico",
+      "Peru",
+      "Algeria",
+      "Bahrain",
+      "Egypt",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Lebanon",
+      "Libya",
+      "Morocco",
+      "Oman",
+      "Palestine",
+      "Qatar",
+      "Saudi Arabia",
+      "Tunisia",
+      "United Arab Emirates",
+      "United States",
+      "Canada",
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ghana",
+      "Ethiopia"
+    ],
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
+  },
+  {
+    "title": "Legal Expert (Real Estate Law)",
+    "company": "micro1",
+    "apply_url": "https://jobs.micro1.ai/post/4baa1b2f-b55d-4e1b-a4ff-b710f8b2bb9a?referralCode=f6cf7f5c-2a5b-4156-ac3e-e6dc8329426d&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+    "location": "Remote",
+    "is_remote": true,
+    "salary_min": 0,
+    "salary_max": 0,
+    "tags": [
+      "AI Training"
+    ],
+    "description": "Role Title: Legal Expert (Real Estate Law)\n\nRole Type: Contractor\n\nLocation: Remote\n\nmicro1 is engaging Legal Experts (Real Estate Law) to contribute expertise to a unique customer project at the intersection of law and advanced technology. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. This opportunity is suited to practitioners who are passionate about legal accuracy, clarity, and the future of intelligent systems.\n\nScope of Work\n\n- Analyze and respond to real estate law scenarios, questions, and hypotheticals to provide expert-level input and guidance.\n- Draft, review, and annotate sample contracts, leases, and related real estate documents to support nuanced AI training.\n- Assess the legal reasoning performed by AI-generated answers and provide structured feedback to refine the system.\n- Conduct research into statutes, case law, and regulations covering commercial leasing, acquisitions, land use, and related topics.\n- Identify key legal concepts, risks, and practical considerations in commercial real estate transactions and litigation.\n- Participate in periodic written and verbal discussions with project facilitators to clarify deliverables and ensure relevance and quality of content.\n\nPreferred Qualifications\n\n- Licensed attorney in good standing with a US state bar or Canadian law society, residing in the US or Canada.\n- Minimum of 3 years’ recent experience practicing real estate law, with substantial focus on commercial matters.\n- Proven expertise in contract drafting, leasing, land use, zoning, financing, acquisitions, title, closings, or real estate litigation.\n- Exceptional written and verbal communication skills, with attention to legal clarity and precision.\n- Demonstrated ability to distill complex legal principles and reasoning into accessible and instructive commentary.\n- Strong legal research skills and familiarity with authoritative legal resources and databases.\n- Interest in technology, AI, or legal innovation considered a plus.",
+    "job_type": "Contract",
+    "date_posted": "2026-12-13T21:36:28+00:00",
+    "source": "micro1",
+    "source_board": "micro1:referral",
+    "source_job_id": "4baa1b2f-b55d-4e1b-a4ff-b710f8b2bb9a",
+    "field": "other",
+    "field_label": "Specialist",
+    "source_url": "https://prod-api.micro1.ai/api/v1/job/portal/referral/<referral>/jobs",
+    "hourly_min": 80.0,
+    "hourly_max": 180.0,
+    "referral_reward": 1000.0,
+    "is_referral": true,
+    "openings": 1,
+    "high_demand": false,
+    "skills": [
+      "Real Estate Law",
+      "Commercial Leasing",
+      "Contract Drafting",
+      "Land Use",
+      "Legal Research"
+    ],
+    "source_verified": true,
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
+    "slug": "legal-expert-real-estate-law-micro1-1313",
+    "first_seen": "2026-12-14T13:33:36.085998+00:00",
+    "applicant_countries": [
+      "Bangladesh",
+      "Hong Kong",
+      "India",
+      "Indonesia",
+      "Japan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Malaysia",
+      "Pakistan",
+      "Philippines",
+      "Singapore",
+      "Sri Lanka",
+      "Taiwan",
+      "Thailand",
+      "Uzbekistan",
+      "Vietnam",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Italy",
+      "Netherlands",
+      "Portugal",
+      "Russia",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Mexico",
+      "Peru",
+      "Algeria",
+      "Bahrain",
+      "Egypt",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Lebanon",
+      "Libya",
+      "Morocco",
+      "Oman",
+      "Palestine",
+      "Qatar",
+      "Saudi Arabia",
+      "Tunisia",
+      "United Arab Emirates",
+      "United States",
+      "Canada",
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ghana",
+      "Ethiopia"
+    ],
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
+  },
+  {
+    "title": "Legal Expert (Tax Law)",
+    "company": "micro1",
+    "apply_url": "https://jobs.micro1.ai/post/899dfb10-ad77-4cf1-beac-fd696cd94bb0?referralCode=f6cf7f5c-2a5b-4156-ac3e-e6dc8329426d&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+    "location": "Remote",
+    "is_remote": true,
+    "salary_min": 0,
+    "salary_max": 0,
+    "tags": [
+      "AI Training"
+    ],
+    "description": "Role Title: Legal Expert (Tax Law)\n\nRole Type: Contractor\n\nLocation: Remote\n\nmicro1 is engaging Legal Expert (Tax Law) professionals to contribute specialized knowledge to a high-impact customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\n\nScope of Work\n\n- Analyze and answer authentic tax law questions to inform AI system training and evaluation.\n- Review, critique, and enhance AI-generated legal content for accuracy, clarity, and compliance with current tax laws and precedents.\n- Draft, annotate, and edit legal documents and research materials pertaining to federal, state, or international tax matters.\n- Participate in scenario-based assessments, providing explanations or alternative solutions based on your professional reasoning.\n- Conduct targeted legal research on complex tax planning and controversy topics, synthesizing findings for AI learning modules.\n- Deliver clear, effective written and verbal feedback on the AI system's outputs to help refine its responses and logic.\n\nPreferred Qualifications\n\n- Licensed attorney admitted to practice law in the US (any state) or Canada (any province or territory).\n- Minimum of 3 years’ experience in tax law, including tax planning, structuring, or tax controversy (e.g., IRS, CRA, or tax court representation).\n- Demonstrated expertise in legal research, writing, and analysis within the field of taxation.\n- Strong written and verbal communication abilities, with a focus on precision and clarity.\n- Experience advising on corporate, partnership, or international tax matters.\n- LLM in Taxation or advanced tax law coursework is considered an asset.\n- Meticulous attention to detail, with a commitment to delivering practical, actionable legal insights.",
+    "job_type": "Contract",
+    "date_posted": "2026-12-13T21:11:45+00:00",
+    "source": "micro1",
+    "source_board": "micro1:referral",
+    "source_job_id": "899dfb10-ad77-4cf1-beac-fd696cd94bb0",
+    "field": "other",
+    "field_label": "Specialist",
+    "source_url": "https://prod-api.micro1.ai/api/v1/job/portal/referral/<referral>/jobs",
+    "hourly_min": 80.0,
+    "hourly_max": 180.0,
+    "referral_reward": 1000.0,
+    "is_referral": true,
+    "openings": 1,
+    "high_demand": false,
+    "skills": [
+      "Tax Law",
+      "Tax Planning",
+      "Tax Controversy",
+      "Legal Writing",
+      "Legal Research"
+    ],
+    "source_verified": true,
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
+    "slug": "legal-expert-tax-law-micro1-1314",
+    "first_seen": "2026-12-14T13:33:36.085998+00:00",
+    "applicant_countries": [
+      "Bangladesh",
+      "Hong Kong",
+      "India",
+      "Indonesia",
+      "Japan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Malaysia",
+      "Pakistan",
+      "Philippines",
+      "Singapore",
+      "Sri Lanka",
+      "Taiwan",
+      "Thailand",
+      "Uzbekistan",
+      "Vietnam",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Italy",
+      "Netherlands",
+      "Portugal",
+      "Russia",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Mexico",
+      "Peru",
+      "Algeria",
+      "Bahrain",
+      "Egypt",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Lebanon",
+      "Libya",
+      "Morocco",
+      "Oman",
+      "Palestine",
+      "Qatar",
+      "Saudi Arabia",
+      "Tunisia",
+      "United Arab Emirates",
+      "United States",
+      "Canada",
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ghana",
+      "Ethiopia"
+    ],
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
+  },
+  {
+    "title": "Legal Expert (Patent Litigation)",
+    "company": "micro1",
+    "apply_url": "https://jobs.micro1.ai/post/9c08e66a-800a-45e1-9a82-20744fc33a6a?referralCode=f6cf7f5c-2a5b-4156-ac3e-e6dc8329426d&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+    "location": "Remote",
+    "is_remote": true,
+    "salary_min": 0,
+    "salary_max": 0,
+    "tags": [
+      "AI Training"
+    ],
+    "description": "Role Title: Legal Expert (Patent Litigation)\n\nRole Type: Contractor\n\nLocation: Remote\n\nmicro1 is engaging Legal Expert (Patent Litigation) professionals to contribute their deep subject matter knowledge to a customer's high-impact project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\n\nScope of Work\n\n- Review and assess complex patent litigation scenarios, focusing on infringement, invalidity contentions, and related proceedings.\n- Analyze, annotate, and explain claim construction issues and Markman hearing materials.\n- Evaluate and summarize PTAB proceedings, including inter partes review, post-grant review, and related filings.\n- Draft and critique sample legal briefs, motions, and expert reports to inform AI system understanding.\n- Research and provide written analysis of legal questions arising in federal district court, ITC Section 337 investigations, and Federal Circuit appeals.\n- Deliver clear, concise feedback on AI-generated answers to ensure technical and legal accuracy.\n\nPreferred Qualifications\n\n- Active license to practice law in the United States or Canada, with a minimum of 3 years’ hands-on experience in patent litigation.\n- Demonstrated expertise litigating patent infringement and validity disputes in federal district court or before the PTAB.\n- Experience participating in Markman hearings, claim construction, and expert discovery.\n- Track record of preparing and reviewing legal briefs, motions, and patent-related expert reports.\n- Strong legal writing and research abilities, with an emphasis on clarity and precision.\n- Technical degree in engineering or the sciences is a strong plus.\n- Exceptional written and verbal communication skills; able to distill complex legal concepts for a range of audiences.",
+    "job_type": "Contract",
+    "date_posted": "2026-12-13T22:04:29+00:00",
+    "source": "micro1",
+    "source_board": "micro1:referral",
+    "source_job_id": "9c08e66a-800a-45e1-9a82-20744fc33a6a",
+    "field": "other",
+    "field_label": "Specialist",
+    "source_url": "https://prod-api.micro1.ai/api/v1/job/portal/referral/<referral>/jobs",
+    "hourly_min": 80.0,
+    "hourly_max": 180.0,
+    "referral_reward": 1000.0,
+    "is_referral": true,
+    "openings": 1,
+    "high_demand": false,
+    "skills": [
+      "Patent Litigation",
+      "Claim Construction",
+      "PTAB Proceedings",
+      "Legal Writing",
+      "Legal Research"
+    ],
+    "source_verified": true,
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
+    "slug": "legal-expert-patent-litigation-micro1-1315",
+    "first_seen": "2026-12-14T13:33:36.085998+00:00",
+    "applicant_countries": [
+      "Bangladesh",
+      "Hong Kong",
+      "India",
+      "Indonesia",
+      "Japan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Malaysia",
+      "Pakistan",
+      "Philippines",
+      "Singapore",
+      "Sri Lanka",
+      "Taiwan",
+      "Thailand",
+      "Uzbekistan",
+      "Vietnam",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Italy",
+      "Netherlands",
+      "Portugal",
+      "Russia",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Mexico",
+      "Peru",
+      "Algeria",
+      "Bahrain",
+      "Egypt",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Lebanon",
+      "Libya",
+      "Morocco",
+      "Oman",
+      "Palestine",
+      "Qatar",
+      "Saudi Arabia",
+      "Tunisia",
+      "United Arab Emirates",
+      "United States",
+      "Canada",
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ghana",
+      "Ethiopia"
+    ],
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
+  },
+  {
+    "title": "US Taxpayer - Paid Data Sourcing Opportunity",
+    "company": "micro1",
+    "apply_url": "https://jobs.micro1.ai/post/d3772eed-33ab-404e-b149-772de1d21bf3?referralCode=f6cf7f5c-2a5b-4156-ac3e-e6dc8329426d&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+    "location": "Remote",
+    "is_remote": true,
+    "salary_min": 0,
+    "salary_max": 0,
+    "tags": [
+      "AI Training",
+      "Generalist"
+    ],
+    "description": "Job Description\n\nOpportunity Snapshot**\nPay:** $70, one-time payment (limit one per person) for an individual tax return meeting the project requirements\nCommitment:** One-time submission, no ongoing work.\nLocation:** Remote, US only\nYou'll need:** Your own US federal tax return for tax year 2025 (filed in 2026) ,and a few minutes to answer related questions. US citizenship is not required.\n\nAbout the project**\nmicro1 is running a paid data sourcing project seeking individual 2025 US tax returns that meets the project requirements.\nThe project works with a client that is building AI tools with real, simple US tax data. Your redacted return and answers will be shared with this client for that purpose. You are not asked to prepare, review, or give tax advice. You are asked to share your own return through a secure portal.\nDo not share a return that belongs to anyone else, including a joint filer, family member or a tax preparation client.\n\nWhat you'll do**\n\n- Answer a few short questions to confirm your return meets the requirements.\n- Share your 2025 return through our secure app. Never send your return by email, text, or chat.\n- Answer a few follow-up questions about your return if needed.\n\nWhat we're looking for**\n\n- You are 18 or older and filed your own individual (not joint) US federal tax return for tax year 2025.\n- You lived in one US state for all of 2025.\n- Your income was limited to W-2 wages, simple self-employment (Schedule C with no employees and no inventory), interest or dividends, and simple stock sales. Itemized deductions are fine.\n- No rental income, K-1 income, or cryptocurrency sales.\n\nA note on protection of your personal information**: Should your return be accepted, micro1 will obscure your personal information using our PII transformation process before sharing with the client or any other third party and we will delete your original submission as soon as technically feasible. Additionally micro1 adheres to industry-standard best practices on encryption, access controls, and other security measures; read more in the micro1 Trust Center.\n\nHow it works**\n\n- Apply** and answer a few short eligibility questions.\n- Get approved** after we confirm your eligibility and your identity.\n- Share your return** through our secure upload and get paid once your return is accepted.",
+    "job_type": "Contract",
+    "date_posted": "2026-12-13T22:31:00+00:00",
+    "source": "micro1",
+    "source_board": "micro1:referral",
+    "source_job_id": "d3772eed-33ab-404e-b149-772de1d21bf3",
+    "field": "generalist",
+    "field_label": "Generalist",
+    "source_url": "https://prod-api.micro1.ai/api/v1/job/portal/referral/<referral>/jobs",
+    "hourly_min": null,
+    "hourly_max": null,
+    "referral_reward": 25.0,
+    "is_referral": true,
+    "openings": 10000,
+    "high_demand": true,
+    "skills": [
+      "Taxpayer"
+    ],
+    "source_verified": true,
+    "last_verified": "2026-12-14T13:33:36.085998+00:00",
+    "status": "active",
+    "slug": "us-taxpayer-paid-data-sourcing-opportunity-micro1-1316",
+    "first_seen": "2026-12-14T13:33:36.085998+00:00",
+    "applicant_countries": [
+      "Bangladesh",
+      "Hong Kong",
+      "India",
+      "Indonesia",
+      "Japan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Malaysia",
+      "Pakistan",
+      "Philippines",
+      "Singapore",
+      "Sri Lanka",
+      "Taiwan",
+      "Thailand",
+      "Uzbekistan",
+      "Vietnam",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Italy",
+      "Netherlands",
+      "Portugal",
+      "Russia",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "Argentina",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Mexico",
+      "Peru",
+      "Algeria",
+      "Bahrain",
+      "Egypt",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Lebanon",
+      "Libya",
+      "Morocco",
+      "Oman",
+      "Palestine",
+      "Qatar",
+      "Saudi Arabia",
+      "Tunisia",
+      "United Arab Emirates",
+      "United States",
+      "Canada",
+      "Nigeria",
+      "Kenya",
+      "South Africa",
+      "Ghana",
+      "Ethiopia"
+    ],
+    "details_fetched_at": "2026-12-14T13:33:36.085998+00:00"
   }
 ]
