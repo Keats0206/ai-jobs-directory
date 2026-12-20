@@ -8,6 +8,7 @@ import { Container, SectionLabel, PROSE } from '@/components/page-shell';
 import { getFieldGuide } from '@/lib/field-guides';
 import { DisclosureBar, Headline, StatRow, FieldTile, RoleList, CollectionLinks } from '@/components/training-ui';
 import { FaqSection } from '@/components/faq-section';
+import { SponsorSlot } from '@/components/sponsor-slot';
 
 export function generateStaticParams() {
   return [...getTrainingFields(), ...getTrainingCollections()].map((field) => ({ field: field.slug }));
@@ -102,6 +103,7 @@ export default async function TrainingFieldPage({ params }: { params: Promise<{ 
         </Container>
 
         <Container className="pb-24">
+          <SponsorSlot field={field.slug} />
           <SectionLabel>{`All ${field.jobs.length} ${field.jobs.length === 1 ? 'role' : 'roles'}, ranked by pay`}</SectionLabel>
           <RoleList jobs={field.jobs} ranked showField={false} />
         </Container>
