@@ -1,0 +1,241 @@
+{
+  "edition": "2026-12",
+  "snapshot_date": "2026-12-22",
+  "published": "2026-12-22",
+  "methodology_version": "2026-10",
+  "source": "micro1 public referral job feed (prod-api.micro1.ai) and public job pages",
+  "license": "CC BY 4.0",
+  "doi": null,
+  "overall": {
+    "roles": 378,
+    "hourly_roles": 319,
+    "median_low": 60,
+    "median_high": 120,
+    "p90_high": 180,
+    "max_high": 400,
+    "high_demand": 231,
+    "fields": 20
+  },
+  "fields": [
+    {
+      "slug": "data-analysis",
+      "label": "Data Analysis",
+      "roles": 1,
+      "hourly_roles": 1,
+      "median_low": 150,
+      "median_high": 300,
+      "p90_high": null,
+      "max_high": 300,
+      "high_demand": 0
+    },
+    {
+      "slug": "other",
+      "label": "Specialist",
+      "roles": 107,
+      "hourly_roles": 103,
+      "median_low": 80,
+      "median_high": 170,
+      "p90_high": 180,
+      "max_high": 300,
+      "high_demand": 70
+    },
+    {
+      "slug": "language-audio",
+      "label": "Languages & Audio",
+      "roles": 14,
+      "hourly_roles": 2,
+      "median_low": 24,
+      "median_high": 165,
+      "p90_high": null,
+      "max_high": 165,
+      "high_demand": 0
+    },
+    {
+      "slug": "applied-engineering",
+      "label": "Applied Engineering",
+      "roles": 10,
+      "hourly_roles": 10,
+      "median_low": 90,
+      "median_high": 155,
+      "p90_high": 200,
+      "max_high": 200,
+      "high_demand": 7
+    },
+    {
+      "slug": "humanities",
+      "label": "Humanities",
+      "roles": 1,
+      "hourly_roles": 1,
+      "median_low": 80,
+      "median_high": 150,
+      "p90_high": null,
+      "max_high": 150,
+      "high_demand": 0
+    },
+    {
+      "slug": "law",
+      "label": "Law",
+      "roles": 36,
+      "hourly_roles": 34,
+      "median_low": 80,
+      "median_high": 140,
+      "p90_high": 190,
+      "max_high": 250,
+      "high_demand": 22
+    },
+    {
+      "slug": "education",
+      "label": "Education",
+      "roles": 6,
+      "hourly_roles": 6,
+      "median_low": 80,
+      "median_high": 130,
+      "p90_high": null,
+      "max_high": 130,
+      "high_demand": 4
+    },
+    {
+      "slug": "software-engineering",
+      "label": "Software Engineering",
+      "roles": 22,
+      "hourly_roles": 15,
+      "median_low": 60,
+      "median_high": 120,
+      "p90_high": 262,
+      "max_high": 280,
+      "high_demand": 21
+    },
+    {
+      "slug": "sciences-research",
+      "label": "Science & Research",
+      "roles": 17,
+      "hourly_roles": 14,
+      "median_low": 60,
+      "median_high": 120,
+      "p90_high": 400,
+      "max_high": 400,
+      "high_demand": 13
+    },
+    {
+      "slug": "ai-machine-learning",
+      "label": "AI & Machine Learning",
+      "roles": 14,
+      "hourly_roles": 6,
+      "median_low": 60,
+      "median_high": 120,
+      "p90_high": null,
+      "max_high": 280,
+      "high_demand": 10
+    },
+    {
+      "slug": "finance",
+      "label": "Finance",
+      "roles": 6,
+      "hourly_roles": 3,
+      "median_low": 60,
+      "median_high": 120,
+      "p90_high": null,
+      "max_high": 200,
+      "high_demand": 5
+    },
+    {
+      "slug": "skilled-trades-construction",
+      "label": "Skilled Trades Construction",
+      "roles": 2,
+      "hourly_roles": 2,
+      "median_low": 60,
+      "median_high": 110,
+      "p90_high": null,
+      "max_high": 120,
+      "high_demand": 2
+    },
+    {
+      "slug": "cybersecurity",
+      "label": "Cybersecurity",
+      "roles": 7,
+      "hourly_roles": 4,
+      "median_low": 60,
+      "median_high": 105,
+      "p90_high": null,
+      "max_high": 120,
+      "high_demand": 5
+    },
+    {
+      "slug": "medicine",
+      "label": "Medicine",
+      "roles": 68,
+      "hourly_roles": 65,
+      "median_low": 70,
+      "median_high": 100,
+      "p90_high": 150,
+      "max_high": 150,
+      "high_demand": 40
+    },
+    {
+      "slug": "business-operations",
+      "label": "Business Operations",
+      "roles": 9,
+      "hourly_roles": 9,
+      "median_low": 50,
+      "median_high": 90,
+      "p90_high": null,
+      "max_high": 280,
+      "high_demand": 2
+    },
+    {
+      "slug": "arts-design",
+      "label": "Arts & Design",
+      "roles": 9,
+      "hourly_roles": 3,
+      "median_low": 21,
+      "median_high": 80,
+      "p90_high": null,
+      "max_high": 280,
+      "high_demand": 8
+    },
+    {
+      "slug": "sales-marketing",
+      "label": "Sales & Marketing",
+      "roles": 13,
+      "hourly_roles": 9,
+      "median_low": 20,
+      "median_high": 50,
+      "p90_high": null,
+      "max_high": 300,
+      "high_demand": 4
+    },
+    {
+      "slug": "generalist",
+      "label": "Generalist",
+      "roles": 15,
+      "hourly_roles": 12,
+      "median_low": 23,
+      "median_high": 45,
+      "p90_high": 144,
+      "max_high": 170,
+      "high_demand": 9
+    },
+    {
+      "slug": "retail-hospitality",
+      "label": "Retail & Hospitality",
+      "roles": 4,
+      "hourly_roles": 4,
+      "median_low": 16,
+      "median_high": 44,
+      "p90_high": null,
+      "max_high": 44,
+      "high_demand": 0
+    },
+    {
+      "slug": "robotics",
+      "label": "Robotics",
+      "roles": 17,
+      "hourly_roles": 16,
+      "median_low": 10,
+      "median_high": 15,
+      "p90_high": 103,
+      "max_high": 250,
+      "high_demand": 9
+    }
+  ]
+}

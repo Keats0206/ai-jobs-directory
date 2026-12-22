@@ -1,0 +1,22 @@
+edition,snapshot_date,field_slug,field,roles,hourly_roles,median_low_usd_hr,median_high_usd_hr,p90_high_usd_hr,max_high_usd_hr,high_demand_roles
+2026-12,2026-12-22,all,All fields,378,319,60,120,180,400,231
+2026-12,2026-12-22,data-analysis,Data Analysis,1,1,150,300,,300,0
+2026-12,2026-12-22,other,Specialist,107,103,80,170,180,300,70
+2026-12,2026-12-22,language-audio,Languages & Audio,14,2,24,165,,165,0
+2026-12,2026-12-22,applied-engineering,Applied Engineering,10,10,90,155,200,200,7
+2026-12,2026-12-22,humanities,Humanities,1,1,80,150,,150,0
+2026-12,2026-12-22,law,Law,36,34,80,140,190,250,22
+2026-12,2026-12-22,education,Education,6,6,80,130,,130,4
+2026-12,2026-12-22,software-engineering,Software Engineering,22,15,60,120,262,280,21
+2026-12,2026-12-22,sciences-research,Science & Research,17,14,60,120,400,400,13
+2026-12,2026-12-22,ai-machine-learning,AI & Machine Learning,14,6,60,120,,280,10
+2026-12,2026-12-22,finance,Finance,6,3,60,120,,200,5
+2026-12,2026-12-22,skilled-trades-construction,Skilled Trades Construction,2,2,60,110,,120,2
+2026-12,2026-12-22,cybersecurity,Cybersecurity,7,4,60,105,,120,5
+2026-12,2026-12-22,medicine,Medicine,68,65,70,100,150,150,40
+2026-12,2026-12-22,business-operations,Business Operations,9,9,50,90,,280,2
+2026-12,2026-12-22,arts-design,Arts & Design,9,3,21,80,,280,8
+2026-12,2026-12-22,sales-marketing,Sales & Marketing,13,9,20,50,,300,4
+2026-12,2026-12-22,generalist,Generalist,15,12,23,45,144,170,9
+2026-12,2026-12-22,retail-hospitality,Retail & Hospitality,4,4,16,44,,44,0
+2026-12,2026-12-22,robotics,Robotics,17,16,10,15,103,250,9
