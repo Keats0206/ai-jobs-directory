@@ -1,6 +1,6 @@
 'use client';
 
-import { track } from '@vercel/analytics';
+import { track } from '@/lib/analytics';
 
 /** Outbound referral link to a micro1 data partnership, counted as a partner_click. */
 export function PartnerLink({ href, program, placement, className, children }: {

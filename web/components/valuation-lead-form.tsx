@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { track } from '@vercel/analytics';
+import { track } from '@/lib/analytics';
 import { COMPANY_STATUSES, type CompanyStatus } from '@/lib/valuation-lead';
 
 /** "Get a valuation" lead capture. Emails the site owner; the micro1 application stays one click away. */

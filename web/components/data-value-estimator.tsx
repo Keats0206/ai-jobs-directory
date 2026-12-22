@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { track } from '@vercel/analytics';
+import { track } from '@/lib/analytics';
 import { DATA_SOURCES, estimateDataValue, type DataSourceId } from '@/lib/data-deals';
 
 /** Rough "what is my company's data worth" band. Anchored to reported deals; not a quote. */
