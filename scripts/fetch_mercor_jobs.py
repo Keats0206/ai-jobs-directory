@@ -13,6 +13,7 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.parse
 from datetime import datetime, timezone
@@ -24,6 +25,19 @@ from fetch_micro1_jobs import JOBS_JSON, fetch_json, merge, money  # noqa: E402
 API = 'https://aws.api.mercor.com/work/listings-explore-page'
 JOB_URL = 'https://work.mercor.com/jobs/{}'
 SOURCE_BOARD = 'mercor:explore'
+USER_AGENT = 'ArtificialJobs/1.0 (+https://www.artificialjobs.dev/sources)'
+
+
+def fetch_feed(url):
+    """Mercor's edge returns 403 to Python's HTTP client (since 2026-11-21) but serves the same
+    request, with the same identifying User-Agent, from curl. Fall back to curl on failure."""
+    try:
+        return fetch_json(url)
+    except Exception as error:
+        print(f'mercor: python fetch failed ({error}); retrying with curl', file=sys.stderr)
+    out = subprocess.run(['curl', '-sSf', '--max-time', '60', '--retry', '2', '-A', USER_AGENT,
+                          '-H', 'Accept: application/json', url], check=True, capture_output=True).stdout
+    return json.loads(out)
 
 # Mercor's listingDomain values, mapped onto the site's (micro1-derived) field slugs.
 FIELDS = {
@@ -143,7 +157,7 @@ def main():
     code = os.environ.get('MERCOR_REFERRAL_CODE', '').strip()
     if not code: raise SystemExit('Set MERCOR_REFERRAL_CODE to your Mercor referral code (a UUID).')
     now = datetime.now(timezone.utc).isoformat()
-    payload = fetch_json(API)
+    payload = fetch_feed(API)
     raw_jobs = payload.get('listings') if isinstance(payload, dict) else payload
     if not isinstance(raw_jobs, list): raise SystemExit(f'Unexpected Mercor response: {str(payload)[:200]}')
     # An empty feed is more likely an API change than every role filling at once.
