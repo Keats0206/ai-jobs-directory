@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
 import Link from 'next/link';
 import { trainingJobs, getJobBySlug, platformOf, isIndexableJob } from '@/lib/jobs';
-import { byPay, formatPay, REFERRAL_DISCLOSURE } from '@/lib/training-jobs';
+import { rankJobs, formatPay, REFERRAL_DISCLOSURE } from '@/lib/training-jobs';
 import { timeAgo } from '@/lib/job-utils';
 import { datePosted, validThrough, employmentType } from '@/lib/job-quality';
 import { SiteHeader } from '@/components/site-header';
@@ -46,7 +46,7 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
 
   const pay = formatPay(job);
   const fieldHref = `/ai-training-jobs/${job.field || 'other'}`;
-  const related = trainingJobs.filter((j) => j !== job && j.field === job.field).sort(byPay).slice(0, 5);
+  const related = rankJobs(trainingJobs.filter((j) => j !== job && j.field === job.field)).slice(0, 5);
   const posted = timeAgo(job.date_posted || job.first_seen);
   const verified = timeAgo(job.last_verified);
   const platform = platformOf(job);

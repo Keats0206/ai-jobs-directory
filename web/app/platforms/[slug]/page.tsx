@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getComparisons, getComparison, COMPARE_DISCLOSURE, FACTS_CHECKED, type Fact, type Platform } from '@/lib/compare';
 import { micro1Jobs as trainingJobs } from '@/lib/jobs';
-import { byPay } from '@/lib/training-jobs';
+import { rankJobs } from '@/lib/training-jobs';
 import { SiteHeader } from '@/components/site-header';
 import { SiteFooter } from '@/components/site-footer';
 import { Container, SectionLabel } from '@/components/page-shell';
@@ -56,7 +56,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
   if (!c) notFound();
   const { a, b } = c;
   const others = getComparisons().filter((other) => other.slug !== c.slug);
-  const top = [...trainingJobs].sort(byPay).slice(0, 5);
+  const top = rankJobs(trainingJobs).slice(0, 5);
 
   const sources = [...new Map(
     [a, b].flatMap((p) => Object.values(p.facts)).flatMap((f) => (f.source ? [[f.source.url, f.source] as const] : [])),

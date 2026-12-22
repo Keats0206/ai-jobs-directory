@@ -39,6 +39,25 @@ export const hourlyMax = (job: Job) => job.hourly_max || 0;
 export const byPay = (a: Job, b: Job) =>
   hourlyMax(b) - hourlyMax(a) || (Date.parse(b.date_posted || '') || 0) - (Date.parse(a.date_posted || '') || 0);
 
+/**
+ * Highest-paying first within each platform, alternating micro1 and Mercor, so each platform
+ * gets about half the top spots (a 50/50 test of which pays more referral fees).
+ * micro1 lists higher hourly rates, so a pure pay sort buried Mercor.
+ */
+export function rankJobs(jobs: Job[], lead = 0): Job[] {
+  const queues = new Map<string, Job[]>();
+  for (const job of [...jobs].sort(byPay)) {
+    const key = job.source || 'other';
+    queues.set(key, [...(queues.get(key) || []), job]);
+  }
+  // `lead` picks which platform takes the #1 spot, so callers can rotate it across lists.
+  const sorted = [...queues.keys()].sort().map((key) => queues.get(key)!);
+  const lanes = sorted.map((_, i) => sorted[(i + lead) % sorted.length]);
+  const out: Job[] = [];
+  for (let i = 0; out.length < jobs.length; i++) for (const lane of lanes) if (lane[i]) out.push(lane[i]);
+  return out;
+}
+
 /** Hourly rate when listed, else annual salary (a few roles are salaried), else a flat per-task fee (Mercor). */
 export function formatPay(job: Job): string | null {
   const max = job.hourly_max, min = job.hourly_min;
@@ -58,11 +77,11 @@ export function getTrainingFields(jobs: Job[] = trainingJobs): TrainingField[] {
     const slug = job.field || 'other';
     groups.set(slug, [...(groups.get(slug) || []), job]);
   }
-  return [...groups].map(([slug, list]) => ({
+  return [...groups].map(([slug, list], index) => ({
     slug,
     label: list[0].field_label || slug,
     audience: AUDIENCE[slug] || 'experts',
-    jobs: [...list].sort(byPay),
+    jobs: rankJobs(list, index),
     topRate: Math.max(0, ...list.map(hourlyMax)),
   })).sort((a, b) => b.jobs.length - a.jobs.length);
 }
@@ -96,9 +115,10 @@ const COLLECTIONS: { slug: string; label: string; audience: string; group?: 'lan
 export const MIN_COLLECTION_ROLES = 5;
 
 export function getTrainingCollections(pool: Job[] = trainingJobs): TrainingField[] {
-  return COLLECTIONS.map(({ match, ...collection }) => {
-    const jobs = pool.filter(job => match.test(`${job.title} ${(job.skills || []).join(' ')}`)).sort(byPay);
-    return { ...collection, jobs, topRate: Math.max(0, ...jobs.map(hourlyMax)) };
+  return COLLECTIONS.map(({ match, ...collection }, index) => {
+    const jobs = pool.filter(job => match.test(`${job.title} ${(job.skills || []).join(' ')}`));
+    const ranked = rankJobs(jobs, index);
+    return { ...collection, jobs: ranked, topRate: Math.max(0, ...jobs.map(hourlyMax)) };
   }).filter(collection => collection.jobs.length >= MIN_COLLECTION_ROLES);
 }
 

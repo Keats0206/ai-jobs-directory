@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { trainingJobs } from '@/lib/jobs';
-import { getTrainingFields, getTrainingCollections, trainingStats, byPay, REFERRAL_DISCLOSURE } from '@/lib/training-jobs';
+import { getTrainingFields, getTrainingCollections, trainingStats, rankJobs, REFERRAL_DISCLOSURE } from '@/lib/training-jobs';
 import { SiteHeader } from '@/components/site-header';
 import { SiteFooter } from '@/components/site-footer';
 import { Container } from '@/components/page-shell';
@@ -27,12 +27,11 @@ const STEPS = [
 export default function Home() {
   const stats = trainingStats();
   const fields = getTrainingFields();
-  // Best-paid role from each field (micro1 or Mercor), so the shortlist spans professions.
-  const shortlist = fields
-    .map((field) => field.jobs.find((job) => job.hourly_max))
-    .filter((job): job is (typeof trainingJobs)[number] => Boolean(job))
-    .sort(byPay)
-    .slice(0, 8);
+  // Best-paid micro1 and Mercor role from each field, alternated so the shortlist splits ~50/50.
+  const candidates = fields
+    .flatMap((field) => ['micro1', 'mercor'].map((source) => field.jobs.find((job) => job.source === source && job.hourly_max)))
+    .filter((job): job is (typeof trainingJobs)[number] => Boolean(job));
+  const shortlist = rankJobs(candidates).slice(0, 8);
 
   const faqs = [
     {
