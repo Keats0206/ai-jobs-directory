@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import Script from "next/script";
 import "./globals.css";
 import { SITE_URL, EDITOR, editorJsonLd } from "@/lib/site";
 
@@ -78,6 +79,17 @@ export default function RootLayout({
         <link rel="alternate" type="application/rss+xml" title="Artificial Jobs blog" href="/blog/feed.xml" />
         {children}
         <Analytics />
+        {/* Google Tag Manager (container GTM-MT4WM2TC) */}
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
+        <Script
+          id="gtm"
+          strategy="afterInteractive"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-MT4WM2TC"
+        />
       </body>
     </html>
   );
