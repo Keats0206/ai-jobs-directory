@@ -1,0 +1,31 @@
+name: Check job data freshness
+# The refresh runs on Pete's Mac (micro1 blocks GitHub's runners), so it can silently stop:
+# Mercor failed for a month and micro1 skipped 11 days in Nov 2026. This run fails, and GitHub
+# emails the repo owner, when either source hasn't been verified in 48 hours.
+on:
+  schedule:
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'EOF'
+          import json, sys
+          from datetime import datetime, timedelta, timezone
+          jobs = json.load(open('web/data/jobs.json'))
+          now, stale = datetime.now(timezone.utc), []
+          for source in ('micro1', 'mercor'):
+              seen = [j['last_verified'] for j in jobs if j.get('source') == source and j.get('last_verified')]
+              newest = datetime.fromisoformat(max(seen)) if seen else None
+              age = now - newest if newest else None
+              print(f'{source}: last verified {newest} ({age} ago)')
+              if not newest or age > timedelta(hours=48):
+                  stale.append(source)
+          if stale:
+              print(f'::error::Stale job data for {", ".join(stale)}. Check ~/Library/Logs/artificialjobs-refresh.log on the Mac.')
+              sys.exit(1)
+          EOF
