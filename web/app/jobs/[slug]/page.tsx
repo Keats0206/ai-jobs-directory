@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
 import Link from 'next/link';
-import { trainingJobs, getJobBySlug, platformOf, isIndexableJob } from '@/lib/jobs';
+import { trainingJobs, getJobBySlug, platformOf, isIndexableJob, isDataSourcingOffer } from '@/lib/jobs';
 import { rankJobs, formatPay, REFERRAL_DISCLOSURE } from '@/lib/training-jobs';
 import { timeAgo } from '@/lib/job-utils';
 import { datePosted, validThrough, employmentType } from '@/lib/job-quality';
@@ -37,6 +37,7 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
   // The engineering board is retired: its job URLs pass their ranking to the homepage.
   if (!result || !result.job.is_referral) permanentRedirect('/');
   const { job } = result;
+  if (isDataSourcingOffer(job)) permanentRedirect(`/ai-training-jobs/${job.field || 'generalist'}`);
   if (job.status && job.status !== 'active') {
     if (job.status === 'closed') {
       permanentRedirect(trainingJobs.some((j) => j.field === job.field) ? `/ai-training-jobs/${job.field}` : '/');

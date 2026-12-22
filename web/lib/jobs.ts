@@ -73,8 +73,31 @@ export type PlatformId = keyof typeof PLATFORMS;
 const isOpen = (job: Job) => !job.status || job.status === 'active';
 const isPlatform = (job: Job): job is Job & { source: PlatformId } => Boolean(job.source && job.source in PLATFORMS);
 
+/**
+ * micro1 "US Taxpayer" data-sourcing offers pay you for your own records, not for expert work.
+ * They look out of place next to expert roles, so they are kept off every list.
+ */
+export const isDataSourcingOffer = (job: Job) => /tax ?payer|data (sourcing )?opportunity/i.test(job.title);
+
+/** Same platform, title, pay and location: the same role re-posted, so only the newest is listed. */
+const repostKey = (job: Job) =>
+  [job.source, job.title.toLowerCase().replace(/\s+/g, ' ').trim(), job.hourly_min, job.hourly_max, job.flat_pay_max, job.location].join('|');
+const reposts = new Set<string>();
+const openRoles = allJobs
+  .filter(job => isPlatform(job) && isOpen(job) && !isDataSourcingOffer(job))
+  .sort((a, b) => (Date.parse(b.date_posted || '') || 0) - (Date.parse(a.date_posted || '') || 0));
+const newestByRole = new Set<Job>();
+{
+  const seen = new Set<string>();
+  for (const job of openRoles) {
+    const key = repostKey(job);
+    if (seen.has(key)) reposts.add(job.slug!);
+    else { seen.add(key); newestByRole.add(job); }
+  }
+}
+
 /** Open AI training roles from every expert network: everything the site lists. */
-export const trainingJobs: Job[] = allJobs.filter(job => isPlatform(job) && isOpen(job));
+export const trainingJobs: Job[] = allJobs.filter(job => newestByRole.has(job));
 export const micro1Jobs: Job[] = trainingJobs.filter(job => job.source === 'micro1');
 export const mercorJobs: Job[] = trainingJobs.filter(job => job.source === 'mercor');
 
@@ -83,7 +106,7 @@ export const mercorJobs: Job[] = trainingJobs.filter(job => job.source === 'merc
  * They stay reachable, but only the first of each group is indexed or listed in the sitemap,
  * so Google spends its crawl on pages that say something different.
  */
-const duplicateJobSlugs = new Set<string>();
+const duplicateJobSlugs = new Set<string>(reposts);
 {
   const seen = new Set<string>();
   for (const job of trainingJobs) {

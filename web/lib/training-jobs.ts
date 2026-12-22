@@ -98,7 +98,7 @@ const COLLECTIONS: { slug: string; label: string; audience: string; group?: 'lan
   { slug: 'pharmacists', label: 'Pharmacy', audience: 'pharmacists', match: /pharmac/i },
   { slug: 'dentists', label: 'Dental', audience: 'dentists', match: /dentist|dental/i },
   { slug: 'teachers', label: 'Teaching', audience: 'teachers', match: /teacher|educator|tutor|curriculum/i },
-  { slug: 'accountants', label: 'Accounting', audience: 'accountants', match: /accountant|\bCPA\b|auditor|\btax\b/i },
+  { slug: 'accountants', label: 'Accounting', audience: 'accountants', match: /accountant|accounting|\bCPA\b|\btax\b|(?<!(task|rubric) )auditor/i }, // "Task Auditor" roles are AI-eval work, not accounting.
   { slug: 'chemists', label: 'Chemistry', audience: 'chemists', match: /chemist|chemistry/i },
   { slug: 'physicists', label: 'Physics', audience: 'physicists', match: /physics|physicist/i },
   { slug: 'biologists', label: 'Biology', audience: 'biologists', match: /biolog|bioinformatic/i },
